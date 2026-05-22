@@ -1,0 +1,71 @@
+[
+  {
+    "id": "00000000-0000-0000-0000-000000000001",
+    "fullName": "Manik Lakhanpal",
+    "username": "lakhanpalmanik",
+    "password": "123456",
+    "email": "lakhanpalmanik@gmail.com",
+    "bio": "Passionate about building innovative solutions and collaborating with talented teams.",
+    "skills": [
+      "Swift",
+      "iOS",
+      "macOS",
+      "UI/UX Design"
+    ],
+    "github": "https://github.com/ManikLakhanpal",
+    "linkedIn": "https://linkedin.com/in/lakhanpalmanik"
+  },
+  
+  {
+    "id": "00000000-0000-0000-0000-000000000002",
+    "fullName": "Aniket Singla",
+    "username": "singlaaniket",
+    "password": "123456",
+    "email": "aniket2100.be23@gmail.com",
+    "bio": "Passionate about building innovative solutions and collaborating with talented teams.",
+    "skills": [
+      "Swift",
+      "iOS",
+      "macOS",
+      "UI/UX Design"
+    ],
+    "github": "https://github.com/ManikLakhanpal",
+    "linkedIn": "https://linkedin.com/in/lakhanpalmanik"
+  },
+  
+  {
+    "id": "00000000-0000-0000-0000-000000000003",
+    "fullName": "Ketan Sharma",
+    "username": "sharmaketan",
+    "password": "123456",
+    "email": "ketan2120.be23@chitkara.edu.in",
+    "bio": "Passionate about building innovative solutions and collaborating with talented teams.",
+    "skills": [
+      "Swift",
+      "iOS",
+      "macOS",
+      "UI/UX Design"
+    ],
+    "github": "https://github.com/ManikLakhanpal",
+    "linkedIn": "https://linkedin.com/in/lakhanpalmanik"
+  },
+  
+  {
+    "id": "00000000-0000-0000-0000-000000000004",
+    "fullName": "Ankit Bansal",
+    "username": "bansalankit",
+    "password": "123456",
+    "email": "ankit2106.be23@chitkara.edu.in",
+    "bio": "Passionate about building innovative solutions and collaborating with talented teams.",
+    "skills": [
+      "Swift",
+      "iOS",
+      "macOS",
+      "UI/UX Design"
+    ],
+    "github": "https://github.com/ManikLakhanpal",
+    "linkedIn": "https://linkedin.com/in/lakhanpalmanik"
+  }
+  
+  
+]

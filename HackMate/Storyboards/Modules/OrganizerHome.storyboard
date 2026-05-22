@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="24128" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="Lnd-q3-2aU">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24063"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--Home-->
+        <scene sceneID="s0d-6b-0kx">
+            <objects>
+                <viewController id="Y6W-OH-hqX" customClass="OrganizerHomeViewController" customModule="HackMate" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="5EZ-qb-Rvc">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <segmentedControl opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="top" segmentControlStyle="plain" selectedSegmentIndex="0" translatesAutoresizingMaskIntoConstraints="NO" id="home-segmented-control">
+                                <rect key="frame" x="16" y="232" width="361" height="45"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="0" id="home-seg-height"/>
+                                </constraints>
+                                <segments>
+                                    <segment title="Current"/>
+                                    <segment title="Past"/>
+                                </segments>
+                                <color key="selectedSegmentTintColor" red="0.29999999999999999" green="0.34500000000000003" blue="0.75800000000000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                <connections>
+                                    <action selector="segmentedControlChanged:" destination="Y6W-OH-hqX" eventType="valueChanged" id="home-seg-action"/>
+                                </connections>
+                            </segmentedControl>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Current Hackathons" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="home-section-header" userLabel="Section Header Label">
+                                <rect key="frame" x="16" y="289" width="361" height="24"/>
+                                <fontDescription key="fontDescription" type="boldSystem" pointSize="20"/>
+                                <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <tableView clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" dataMode="prototypes" style="plain" separatorStyle="none" rowHeight="-1" estimatedRowHeight="-1" sectionHeaderHeight="-1" estimatedSectionHeaderHeight="-1" sectionFooterHeight="-1" estimatedSectionFooterHeight="-1" translatesAutoresizingMaskIntoConstraints="NO" id="hXd-gT-8eF">
+                                <rect key="frame" x="0.0" y="325" width="393" height="527"/>
+                                <color key="backgroundColor" red="0.06700000017881394" green="0.070999994874000549" blue="0.11799999326467514" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                <prototypes>
+                                    <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" selectionStyle="none" hidesAccessoryWhenEditing="NO" indentationLevel="1" indentationWidth="0.0" reuseIdentifier="HackathonCardCell" rowHeight="150" id="Jht-2h-bqY" customClass="HackathonCardCell" customModule="HackMate" customModuleProvider="target">
+                                        <rect key="frame" x="0.0" y="50" width="393" height="150"/>
+                                        <autoresizingMask key="autoresizingMask"/>
+                                        <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" insetsLayoutMarginsFromSafeArea="NO" tableViewCell="Jht-2h-bqY" id="xMD-fC-Ztd">
+                                            <rect key="frame" x="0.0" y="0.0" width="393" height="150"/>
+                                            <autoresizingMask key="autoresizingMask"/>
+                                            <subviews>
+                                                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="tZ5-ck-caW" userLabel="Container View">
+                                                    <rect key="frame" x="16" y="8" width="361" height="134"/>
+                                                    <subviews>
+                                                        <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="home" translatesAutoresizingMaskIntoConstraints="NO" id="Thm-a1B-c2D" userLabel="Thumbnail Image">
+                                                            <rect key="frame" x="12" y="12" width="92" height="92"/>
+                                                            <constraints>
+                                                                <constraint firstAttribute="height" constant="92" id="thumb-height"/>
+                                                                <constraint firstAttribute="width" constant="92" id="thumb-width"/>
+                                                            </constraints>
+                                                        </imageView>
+                                                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" horizontalCompressionResistancePriority="749" text="Future Tech Summit" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Mqh-rL-bne" userLabel="Title Label">
+                                                            <rect key="frame" x="116" y="14" width="150" height="20.333333333333329"/>
+                                                            <fontDescription key="fontDescription" type="boldSystem" pointSize="17"/>
+                                                            <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                            <nil key="highlightedColor"/>
+                                                        </label>
+                                                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Jan 8–10 • Hybrid" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="FcW-Je-qUU" userLabel="Date Type Label">
+                                                            <rect key="frame" x="116.00000000000001" y="40.333333333333329" width="120" height="16"/>
+                                                            <fontDescription key="fontDescription" type="system" pointSize="13"/>
+                                                            <color key="textColor" white="0.59999999999999998" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                            <nil key="highlightedColor"/>
+                                                        </label>
+                                                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Reg closes in 18 days" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="home-teams-label" userLabel="Registration Deadline Label">
+                                                            <rect key="frame" x="116" y="60.333333333333329" width="120" height="16"/>
+                                                            <fontDescription key="fontDescription" type="system" pointSize="13"/>
+                                                            <color key="textColor" white="0.59999999999999998" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                            <nil key="highlightedColor"/>
+                                                        </label>
+                                                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Team size: 1-4" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="home-teamsize-label" userLabel="Team Size Label">
+                                                            <rect key="frame" x="116" y="80.333333333333329" width="120" height="16"/>
+                                                            <fontDescription key="fontDescription" type="system" pointSize="13"/>
+                                                            <color key="textColor" white="0.59999999999999998" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                            <nil key="highlightedColor"/>
+                                                        </label>
+
+                                                        <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="chevron.right" catalog="system" translatesAutoresizingMaskIntoConstraints="NO" id="h2T-9d-ggV" userLabel="Chevron">
+                                                            <rect key="frame" x="337" y="61" width="8" height="12.333333333333329"/>
+                                                            <color key="tintColor" white="0.69999999999999996" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                            <constraints>
+                                                                <constraint firstAttribute="height" constant="16" id="chevron-height"/>
+                                                                <constraint firstAttribute="width" constant="8" id="chevron-width"/>
+                                                            </constraints>
+                                                        </imageView>
+                                                    </subviews>
+                                                    <color key="backgroundColor" red="0.10300000011920929" green="0.10999999940395355" blue="0.1940000057220459" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                    <constraints>
+                                                        <constraint firstItem="h2T-9d-ggV" firstAttribute="centerY" secondItem="tZ5-ck-caW" secondAttribute="centerY" id="chevron-centerY"/>
+                                                        <constraint firstItem="h2T-9d-ggV" firstAttribute="trailing" secondItem="tZ5-ck-caW" secondAttribute="trailing" constant="-16" id="chevron-trailing"/>
+                                                        <constraint firstItem="FcW-Je-qUU" firstAttribute="leading" secondItem="Mqh-rL-bne" secondAttribute="leading" id="date-leading"/>
+                                                        <constraint firstItem="FcW-Je-qUU" firstAttribute="top" secondItem="Mqh-rL-bne" secondAttribute="bottom" constant="6" id="date-top"/>
+                                                        <constraint firstItem="FcW-Je-qUU" firstAttribute="trailing" relation="lessThanOrEqual" secondItem="h2T-9d-ggV" secondAttribute="leading" constant="-12" id="date-trailing"/>
+                                                        <constraint firstAttribute="bottom" relation="greaterThanOrEqual" secondItem="home-teamsize-label" secondAttribute="bottom" constant="14" id="meta-bottom"/>
+                                                        <constraint firstItem="home-teams-label" firstAttribute="leading" secondItem="Mqh-rL-bne" secondAttribute="leading" id="meta-leading"/>
+                                                        <constraint firstItem="home-teams-label" firstAttribute="top" secondItem="FcW-Je-qUU" secondAttribute="bottom" constant="4" id="meta-top"/>
+                                                        <constraint firstItem="home-teams-label" firstAttribute="trailing" relation="lessThanOrEqual" secondItem="h2T-9d-ggV" secondAttribute="leading" constant="-12" id="meta-trailing"/>
+                                                        <constraint firstItem="home-teamsize-label" firstAttribute="leading" secondItem="Mqh-rL-bne" secondAttribute="leading" id="teamsize-leading"/>
+                                                        <constraint firstItem="home-teamsize-label" firstAttribute="top" secondItem="home-teams-label" secondAttribute="bottom" constant="4" id="teamsize-top"/>
+                                                        <constraint firstItem="home-teamsize-label" firstAttribute="trailing" relation="lessThanOrEqual" secondItem="h2T-9d-ggV" secondAttribute="leading" constant="-12" id="teamsize-trailing"/>
+
+                                                        <constraint firstItem="Thm-a1B-c2D" firstAttribute="centerY" secondItem="tZ5-ck-caW" secondAttribute="centerY" id="thumb-centerY"/>
+                                                        <constraint firstItem="Thm-a1B-c2D" firstAttribute="leading" secondItem="tZ5-ck-caW" secondAttribute="leading" constant="12" id="thumb-leading"/>
+                                                        <constraint firstItem="Mqh-rL-bne" firstAttribute="leading" secondItem="Thm-a1B-c2D" secondAttribute="trailing" constant="12" id="title-leading"/>
+                                                        <constraint firstItem="Mqh-rL-bne" firstAttribute="top" secondItem="tZ5-ck-caW" secondAttribute="top" constant="14" id="title-top"/>
+                                                        <constraint firstItem="Mqh-rL-bne" firstAttribute="trailing" relation="lessThanOrEqual" secondItem="h2T-9d-ggV" secondAttribute="leading" constant="-12" id="title-trailing"/>
+                                                    </constraints>
+                                                    <userDefinedRuntimeAttributes>
+                                                        <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                                            <integer key="value" value="12"/>
+                                                        </userDefinedRuntimeAttribute>
+                                                    </userDefinedRuntimeAttributes>
+                                                </view>
+                                            </subviews>
+                                            <color key="backgroundColor" red="0.06700000017881394" green="0.070999994874000549" blue="0.11799999326467514" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                            <constraints>
+                                                <constraint firstItem="tZ5-ck-caW" firstAttribute="leading" secondItem="xMD-fC-Ztd" secondAttribute="leading" constant="16" id="4fc-1C-SxC"/>
+                                                <constraint firstAttribute="bottom" secondItem="tZ5-ck-caW" secondAttribute="bottom" constant="8" id="RUq-tJ-LYe"/>
+                                                <constraint firstItem="tZ5-ck-caW" firstAttribute="top" secondItem="xMD-fC-Ztd" secondAttribute="top" constant="8" id="i7L-f5-ZKX"/>
+                                                <constraint firstAttribute="trailing" secondItem="tZ5-ck-caW" secondAttribute="trailing" constant="16" id="xpH-HJ-t6J"/>
+                                            </constraints>
+                                        </tableViewCellContentView>
+                                        <color key="backgroundColor" red="0.06700000017881394" green="0.070999994874000549" blue="0.11799999326467514" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                        <connections>
+                                            <outlet property="chevronImageView" destination="h2T-9d-ggV" id="chevron-outlet"/>
+                                            <outlet property="containerView" destination="tZ5-ck-caW" id="nWJ-7N-Zkq"/>
+                                            <outlet property="dateTypeLabel" destination="FcW-Je-qUU" id="vhR-DH-b8F"/>
+                                            <outlet property="registrationDeadlineLabel" destination="home-teams-label" id="home-teams-outlet"/>
+                                            <outlet property="teamSizeLabel" destination="home-teamsize-label" id="home-teamsize-outlet"/>
+                                            <outlet property="thumbnailImageView" destination="Thm-a1B-c2D" id="thumb-outlet"/>
+                                            <outlet property="titleLabel" destination="Mqh-rL-bne" id="3Sm-vC-hZK"/>
+
+                                        </connections>
+                                    </tableViewCell>
+                                </prototypes>
+                            </tableView>
+                            <label hidden="YES" opaque="NO" userInteractionEnabled="NO" contentMode="center" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="No current hackathons yet" textAlignment="center" lineBreakMode="wordWrap" baselineAdjustment="alignCenters" adjustsFontSizeToFit="NO" numberOfLines="0" translatesAutoresizingMaskIntoConstraints="NO" id="home-empty-state" userLabel="Empty State Label">
+                                <rect key="frame" x="24" y="583" width="345" height="24"/>
+                                <fontDescription key="fontDescription" type="system" weight="medium" pointSize="16"/>
+                                <color key="textColor" white="0.69999999999999996" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="vDu-zF-Fre"/>
+                        <color key="backgroundColor" red="0.06700000017881394" green="0.070999994874000549" blue="0.11799999326467514" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                        <constraints>
+                            <constraint firstItem="hXd-gT-8eF" firstAttribute="leading" secondItem="vDu-zF-Fre" secondAttribute="leading" id="0HK-z6-jhI"/>
+                            <constraint firstItem="hXd-gT-8eF" firstAttribute="trailing" secondItem="vDu-zF-Fre" secondAttribute="trailing" id="RMF-6i-aQW"/>
+                            <constraint firstItem="home-segmented-control" firstAttribute="leading" secondItem="vDu-zF-Fre" secondAttribute="leading" constant="16" id="home-seg-leading"/>
+                            <constraint firstItem="home-segmented-control" firstAttribute="top" secondItem="vDu-zF-Fre" secondAttribute="top" constant="0" id="home-seg-top"/>
+                            <constraint firstItem="vDu-zF-Fre" firstAttribute="trailing" secondItem="home-segmented-control" secondAttribute="trailing" constant="16" id="home-seg-trailing"/>
+                            <constraint firstItem="home-section-header" firstAttribute="top" secondItem="home-segmented-control" secondAttribute="bottom" constant="12" id="home-header-top"/>
+                            <constraint firstItem="home-section-header" firstAttribute="leading" secondItem="vDu-zF-Fre" secondAttribute="leading" constant="16" id="home-header-leading"/>
+                            <constraint firstItem="vDu-zF-Fre" firstAttribute="trailing" secondItem="home-section-header" secondAttribute="trailing" constant="16" id="home-header-trailing"/>
+                            <constraint firstItem="hXd-gT-8eF" firstAttribute="top" secondItem="home-section-header" secondAttribute="bottom" constant="12" id="home-table-top"/>
+                            <constraint firstItem="hXd-gT-8eF" firstAttribute="bottom" secondItem="5EZ-qb-Rvc" secondAttribute="bottom" id="jv7-0h-Ek3"/>
+                            <constraint firstItem="home-empty-state" firstAttribute="centerX" secondItem="vDu-zF-Fre" secondAttribute="centerX" id="home-empty-centerX"/>
+                            <constraint firstItem="home-empty-state" firstAttribute="centerY" secondItem="hXd-gT-8eF" secondAttribute="centerY" id="home-empty-centerY"/>
+                            <constraint firstItem="home-empty-state" firstAttribute="leading" relation="greaterThanOrEqual" secondItem="vDu-zF-Fre" secondAttribute="leading" constant="24" id="home-empty-leading"/>
+                            <constraint firstItem="vDu-zF-Fre" firstAttribute="trailing" relation="greaterThanOrEqual" secondItem="home-empty-state" secondAttribute="trailing" constant="24" id="home-empty-trailing"/>
+                        </constraints>
+                    </view>
+                    <tabBarItem key="tabBarItem" title="Home" image="house" catalog="system" id="FLz-pE-Lhg"/>
+                    <navigationItem key="navigationItem" title="Home" id="n9I-ka-ouA"/>
+                    <simulatedTabBarMetrics key="simulatedBottomBarMetrics"/>
+                    <connections>
+                        <outlet property="filterSegmentedControl" destination="home-segmented-control" id="home-seg-outlet"/>
+                        <outlet property="sectionHeaderLabel" destination="home-section-header" id="home-header-outlet"/>
+                        <outlet property="tableView" destination="hXd-gT-8eF" id="fJr-sK-DxR"/>
+                        <outlet property="emptyStateLabel" destination="home-empty-state" id="home-empty-outlet"/>
+                        <segue destination="view-hackathon-ref" kind="show" identifier="ShowViewHackathonDetails" id="home-show-hackathon-segue"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="Ief-a0-LHa" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1066.4122137404579" y="91.549295774647888"/>
+        </scene>
+        <!--ViewHackathonViewController-->
+        <scene sceneID="view-hackathon-ref-scene">
+            <objects>
+                <viewControllerPlaceholder storyboardName="CreateHackathon" referencedIdentifier="ViewHackathonViewController" id="view-hackathon-ref" sceneMemberID="viewController">
+                    <navigationItem key="navigationItem" id="view-hackathon-nav-item"/>
+                </viewControllerPlaceholder>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="view-hackathon-ref-responder" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1770" y="92"/>
+        </scene>
+        <!--Navigation Controller-->
+        <scene sceneID="wug-Y5-xo1">
+            <objects>
+                <navigationController automaticallyAdjustsScrollViewInsets="NO" id="Lnd-q3-2aU" sceneMemberID="viewController">
+                    <toolbarItems/>
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" largeTitles="YES" id="bsK-bX-fre">
+                        <rect key="frame" x="0.0" y="118" width="393" height="106"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <nil name="viewControllers"/>
+                    <connections>
+                        <segue destination="Y6W-OH-hqX" kind="relationship" relationship="rootViewController" id="4aw-kc-XC8"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="DWV-CG-wDX" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="139.69465648854961" y="91.549295774647888"/>
+        </scene>
+    </scenes>
+    <resources>
+        <image name="chevron.right" catalog="system" width="97" height="128"/>
+        <image name="home" width="714" height="402"/>
+        <image name="house" catalog="system" width="128" height="104"/>
+    </resources>
+</document>

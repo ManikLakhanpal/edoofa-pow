@@ -1,0 +1,12 @@
+[
+  {
+    "id": "00000000-0000-0000-0000-000000000008",
+    "username": "lakhanpalmanik",
+    "title": "Welcome to HackMate!",
+    "message": "Start exploring hackathons and building amazing projects.",
+    "type": "System",
+    "isRead": false,
+    "createdAt": 754016400,
+    "actionTitle": "Get Started"
+  }
+]

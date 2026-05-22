@@ -1,0 +1,81 @@
+[
+  {
+    "id": "00000000-0000-0000-0000-000000000201",
+    "name": "Neural Net Ninjas",
+    "hackathonId": "00000000-0000-0000-0000-000000000101",
+    "leaderId": "00000000-0000-0000-0000-000000000001",
+    "memberIds": [
+      "00000000-0000-0000-0000-000000000001",
+      "00000000-0000-0000-0000-000000000002",
+      "00000000-0000-0000-0000-000000000003"
+    ],
+    "createdAt": 1734307200,
+    "description": "A passionate team focused on building AI-powered solutions",
+    "teamIcon": "Team1"
+  },
+  {
+    "id": "00000000-0000-0000-0000-000000000202",
+    "name": "CodeCrafters",
+    "hackathonId": "00000000-0000-0000-0000-000000000102",
+    "leaderId": "00000000-0000-0000-0000-000000000002",
+    "memberIds": [
+      "00000000-0000-0000-0000-000000000002",
+      "00000000-0000-0000-0000-000000000001",
+      "00000000-0000-0000-0000-000000000004"
+    ],
+    "createdAt": 1734393600,
+    "description": "Crafting beautiful code for a better tomorrow",
+    "teamIcon": "Team2"
+  },
+  {
+    "id": "00000000-0000-0000-0000-000000000203",
+    "name": "Tech Titans",
+    "hackathonId": "00000000-0000-0000-0000-000000000103",
+    "leaderId": "00000000-0000-0000-0000-000000000003",
+    "memberIds": [
+      "00000000-0000-0000-0000-000000000003",
+      "00000000-0000-0000-0000-000000000004"
+    ],
+    "createdAt": 1734480000,
+    "description": "Building technology that creates social impact",
+    "teamIcon": null
+  },
+  {
+    "id": "00000000-0000-0000-0000-000000000204",
+    "name": "AI Innovators",
+    "hackathonId": "00000000-0000-0000-0000-000000000104",
+    "leaderId": "00000000-0000-0000-0000-000000000004",
+    "memberIds": [
+      "00000000-0000-0000-0000-000000000004"
+    ],
+    "createdAt": 1734566400,
+    "description": "Innovating with blockchain and Web3",
+    "teamIcon": null
+  },
+  {
+    "id": "00000000-0000-0000-0000-000000000205",
+    "name": "Mobile Mavericks",
+    "hackathonId": "00000000-0000-0000-0000-000000000105",
+    "leaderId": "00000000-0000-0000-0000-000000000001",
+    "memberIds": [
+      "00000000-0000-0000-0000-000000000001",
+      "00000000-0000-0000-0000-000000000003"
+    ],
+    "createdAt": 1734652800,
+    "description": "Creating amazing mobile experiences",
+    "teamIcon": "Team1"
+  },
+  {
+    "id": "00000000-0000-0000-0000-000000000206",
+    "name": "XR Explorers",
+    "hackathonId": "00000000-0000-0000-0000-000000000106",
+    "leaderId": "00000000-0000-0000-0000-000000000002",
+    "memberIds": [
+      "00000000-0000-0000-0000-000000000002",
+      "00000000-0000-0000-0000-000000000004"
+    ],
+    "createdAt": 1734739200,
+    "description": "Exploring the boundaries of AR/VR",
+    "teamIcon": "Team2"
+  }
+]

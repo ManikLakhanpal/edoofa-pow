@@ -1,0 +1,11 @@
+[
+  {
+    "id": "00000000-0000-0000-0000-000000000006",
+    "hackathonId": "00000000-0000-0000-0000-000000000003",
+    "teamId": "00000000-0000-0000-0000-000000000004",
+    "title": "Sample Submission",
+    "description": "A sample submission to populate initial app state",
+    "submittedAt": 754016400,
+    "status": "Draft"
+  }
+]

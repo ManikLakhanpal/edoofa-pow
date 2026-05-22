@@ -1,0 +1,32 @@
+[
+  {
+    "id": "00000000-0000-0000-0000-000000000901",
+    "hackathonId": "00000000-0000-0000-0000-000000000101",
+    "authorName": "Tech Innovators",
+    "message": "Submission deadline: tomorrow 5 PM",
+    "createdAt": 1766006400
+  },
+  {
+    "id": "00000000-0000-0000-0000-000000000902",
+    "hackathonId": "00000000-0000-0000-0000-000000000101",
+    "authorName": "Tech Innovators",
+    "message": "Team formation guidelines",
+    "createdAt": 1765999200
+  },
+  {
+    "id": "00000000-0000-0000-0000-000000000903",
+    "hackathonId": "00000000-0000-0000-0000-000000000101",
+    "authorName": "Tech Innovators",
+    "message": "Welcome to the hackathon!",
+    "createdAt": 1765920000
+  },
+  {
+    "id": "00000000-0000-0000-0000-000000000904",
+    "hackathonId": "00000000-0000-0000-0000-000000000104",
+    "authorName": "BlockChain Labs",
+    "message": "New mentor AMA starts at 6 PM today in the Discord Stage channel.",
+    "createdAt": 1766002800
+  }
+]
+
+

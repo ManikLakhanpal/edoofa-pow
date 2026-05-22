@@ -1,0 +1,1283 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="24127" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="ufc-4e-uVM">
+    <device id="retina6_12" orientation="portrait" appearance="dark"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24063"/>
+        <capability name="Image references" minToolsVersion="12.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--Teams-->
+        <scene sceneID="s0d-6b-0kx">
+            <objects>
+                <viewController storyboardIdentifier="TeamsViewController" title="Teams" id="Y6W-OH-hqX" customClass="TeamsViewController" customModule="HackMate" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="5EZ-qb-Rvc">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <segmentedControl opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="top" segmentControlStyle="plain" selectedSegmentIndex="0" translatesAutoresizingMaskIntoConstraints="NO" id="teams-segmented-control">
+                                <rect key="frame" x="20" y="192" width="353" height="45"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="44" id="seg-height"/>
+                                </constraints>
+                                <segments>
+                                    <segment title="Current"/>
+                                    <segment title="Past"/>
+                                </segments>
+                                <color key="selectedSegmentTintColor" red="0.33333333333333331" green="0.38431372549019605" blue="0.96470588235294119" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                <connections>
+                                    <action selector="segmentedControlChanged:" destination="Y6W-OH-hqX" eventType="valueChanged" id="seg-action"/>
+                                </connections>
+                            </segmentedControl>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Teams you're currently part of" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="subtitle-label">
+                                <rect key="frame" x="20" y="256" width="353" height="17"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                <color key="textColor" red="0.59999999999999998" green="0.59999999999999998" blue="0.59999999999999998" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <tableView clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" dataMode="prototypes" style="plain" separatorStyle="none" rowHeight="-1" estimatedRowHeight="110" sectionHeaderHeight="-1" estimatedSectionHeaderHeight="-1" sectionFooterHeight="-1" estimatedSectionFooterHeight="-1" translatesAutoresizingMaskIntoConstraints="NO" id="teams-table-view">
+                                <rect key="frame" x="0.0" y="293" width="393" height="476"/>
+                                <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <prototypes>
+                                    <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" preservesSuperviewLayoutMargins="YES" selectionStyle="none" indentationWidth="10" reuseIdentifier="TeamTableViewCell" rowHeight="110" id="team-cell" customClass="TeamTableViewCell" customModule="HackMate" customModuleProvider="target">
+                                        <rect key="frame" x="0.0" y="50" width="393" height="110"/>
+                                        <autoresizingMask key="autoresizingMask"/>
+                                        <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" preservesSuperviewLayoutMargins="YES" insetsLayoutMarginsFromSafeArea="NO" tableViewCell="team-cell" id="cell-content">
+                                            <rect key="frame" x="0.0" y="0.0" width="393" height="110"/>
+                                            <autoresizingMask key="autoresizingMask"/>
+                                            <subviews>
+                                                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="container-view">
+                                                    <rect key="frame" x="16" y="8" width="361" height="94"/>
+                                                    <subviews>
+                                                        <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="team-image-view">
+                                                            <rect key="frame" x="16" y="19" width="56" height="56"/>
+                                                            <color key="backgroundColor" red="0.20000000000000001" green="0.22" blue="0.29999999999999999" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                            <constraints>
+                                                                <constraint firstAttribute="height" constant="56" id="img-height"/>
+                                                                <constraint firstAttribute="width" constant="56" id="img-width"/>
+                                                            </constraints>
+                                                            <userDefinedRuntimeAttributes>
+                                                                <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                                                    <integer key="value" value="28"/>
+                                                                </userDefinedRuntimeAttribute>
+                                                            </userDefinedRuntimeAttributes>
+                                                        </imageView>
+                                                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Neural Net Ninjas" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="team-name-label">
+                                                            <rect key="frame" x="84" y="19" width="163" height="24"/>
+                                                            <fontDescription key="fontDescription" type="boldSystem" pointSize="20"/>
+                                                            <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                            <nil key="highlightedColor"/>
+                                                        </label>
+                                                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Global AI Hackathon 2025" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="hackathon-name-label">
+                                                            <rect key="frame" x="84.000000000000014" y="47" width="158.33333333333337" height="16"/>
+                                                            <fontDescription key="fontDescription" type="system" pointSize="13"/>
+                                                            <color key="textColor" red="0.59999999999999998" green="0.59999999999999998" blue="0.59999999999999998" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                            <nil key="highlightedColor"/>
+                                                        </label>
+                                                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="3 members" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="member-count-label">
+                                                            <rect key="frame" x="84" y="67" width="68.333333333333314" height="16"/>
+                                                            <fontDescription key="fontDescription" type="system" pointSize="13"/>
+                                                            <color key="textColor" red="0.59999999999999998" green="0.59999999999999998" blue="0.59999999999999998" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                            <nil key="highlightedColor"/>
+                                                        </label>
+                                                        <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="status-badge-view">
+                                                            <rect key="frame" x="271" y="31" width="80" height="32"/>
+                                                            <subviews>
+                                                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Ongoing" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="status-label">
+                                                                    <rect key="frame" x="8" y="8.3333333333333357" width="64" height="15.666666666666664"/>
+                                                                    <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="13"/>
+                                                                    <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                                    <nil key="highlightedColor"/>
+                                                                </label>
+                                                            </subviews>
+                                                            <color key="backgroundColor" red="0.33333333333333331" green="0.38431372549019605" blue="0.96470588235294119" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                            <constraints>
+                                                                <constraint firstAttribute="height" constant="32" id="badge-height"/>
+                                                                <constraint firstAttribute="width" constant="80" id="badge-width"/>
+                                                                <constraint firstItem="status-label" firstAttribute="centerY" secondItem="status-badge-view" secondAttribute="centerY" id="lbl-centerY"/>
+                                                                <constraint firstItem="status-label" firstAttribute="leading" secondItem="status-badge-view" secondAttribute="leading" constant="8" id="lbl-lead"/>
+                                                                <constraint firstAttribute="trailing" secondItem="status-label" secondAttribute="trailing" constant="8" id="lbl-trail"/>
+                                                            </constraints>
+                                                            <userDefinedRuntimeAttributes>
+                                                                <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                                                    <integer key="value" value="16"/>
+                                                                </userDefinedRuntimeAttribute>
+                                                            </userDefinedRuntimeAttributes>
+                                                        </view>
+                                                        <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="chevron.right" catalog="system" translatesAutoresizingMaskIntoConstraints="NO" id="chevron-image-view">
+                                                            <rect key="frame" x="339" y="72" width="12" height="8.3333333333333286"/>
+                                                            <color key="tintColor" red="0.59999999999999998" green="0.59999999999999998" blue="0.59999999999999998" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                            <constraints>
+                                                                <constraint firstAttribute="height" constant="12" id="chev-height"/>
+                                                                <constraint firstAttribute="width" constant="12" id="chev-width"/>
+                                                            </constraints>
+                                                        </imageView>
+                                                    </subviews>
+                                                    <color key="backgroundColor" red="0.10300000011920929" green="0.10999999940395355" blue="0.1939999908208847" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                                    <constraints>
+                                                        <constraint firstItem="status-badge-view" firstAttribute="centerY" secondItem="container-view" secondAttribute="centerY" id="badge-centerY"/>
+                                                        <constraint firstItem="status-badge-view" firstAttribute="leading" relation="greaterThanOrEqual" secondItem="team-name-label" secondAttribute="trailing" constant="12" id="badge-spacing"/>
+                                                        <constraint firstItem="status-badge-view" firstAttribute="trailing" secondItem="container-view" secondAttribute="trailing" constant="-10" id="badge-trail"/>
+                                                        <constraint firstAttribute="bottom" secondItem="chevron-image-view" secondAttribute="bottom" constant="12" id="chev-bottom"/>
+                                                        <constraint firstItem="chevron-image-view" firstAttribute="trailing" secondItem="status-badge-view" secondAttribute="trailing" id="chev-trail"/>
+                                                        <constraint firstItem="hackathon-name-label" firstAttribute="leading" secondItem="team-name-label" secondAttribute="leading" id="hack-lead"/>
+                                                        <constraint firstItem="hackathon-name-label" firstAttribute="top" secondItem="team-name-label" secondAttribute="bottom" constant="4" id="hack-top"/>
+                                                        <constraint firstItem="hackathon-name-label" firstAttribute="trailing" relation="lessThanOrEqual" secondItem="status-badge-view" secondAttribute="leading" constant="-8" id="hack-trail"/>
+                                                        <constraint firstItem="team-image-view" firstAttribute="centerY" secondItem="container-view" secondAttribute="centerY" id="img-centerY"/>
+                                                        <constraint firstItem="team-image-view" firstAttribute="leading" secondItem="container-view" secondAttribute="leading" constant="16" id="img-lead"/>
+                                                        <constraint firstItem="member-count-label" firstAttribute="leading" secondItem="team-name-label" secondAttribute="leading" id="member-lead"/>
+                                                        <constraint firstItem="member-count-label" firstAttribute="top" secondItem="hackathon-name-label" secondAttribute="bottom" constant="4" id="member-top"/>
+                                                        <constraint firstItem="member-count-label" firstAttribute="trailing" relation="lessThanOrEqual" secondItem="chevron-image-view" secondAttribute="leading" constant="-8" id="member-trail"/>
+                                                        <constraint firstItem="team-name-label" firstAttribute="leading" secondItem="team-image-view" secondAttribute="trailing" constant="12" id="name-lead"/>
+                                                        <constraint firstItem="team-name-label" firstAttribute="top" secondItem="team-image-view" secondAttribute="top" id="name-top"/>
+                                                    </constraints>
+                                                    <userDefinedRuntimeAttributes>
+                                                        <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                                            <integer key="value" value="16"/>
+                                                        </userDefinedRuntimeAttribute>
+                                                    </userDefinedRuntimeAttributes>
+                                                </view>
+                                            </subviews>
+                                            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                            <constraints>
+                                                <constraint firstAttribute="bottom" secondItem="container-view" secondAttribute="bottom" constant="8" id="cont-bottom"/>
+                                                <constraint firstItem="container-view" firstAttribute="leading" secondItem="cell-content" secondAttribute="leading" constant="16" id="cont-lead"/>
+                                                <constraint firstItem="container-view" firstAttribute="top" secondItem="cell-content" secondAttribute="top" constant="8" id="cont-top"/>
+                                                <constraint firstAttribute="trailing" secondItem="container-view" secondAttribute="trailing" constant="16" id="cont-trail"/>
+                                            </constraints>
+                                        </tableViewCellContentView>
+                                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <connections>
+                                            <outlet property="chevronImageView" destination="chevron-image-view" id="chev-outlet"/>
+                                            <outlet property="containerView" destination="container-view" id="cont-outlet"/>
+                                            <outlet property="hackathonNameLabel" destination="hackathon-name-label" id="hack-outlet"/>
+                                            <outlet property="memberCountLabel" destination="member-count-label" id="member-outlet"/>
+                                            <outlet property="statusBadge" destination="status-badge-view" id="badge-outlet"/>
+                                            <outlet property="statusLabel" destination="status-label" id="status-outlet"/>
+                                            <outlet property="teamImageView" destination="team-image-view" id="img-outlet"/>
+                                            <outlet property="teamNameLabel" destination="team-name-label" id="name-outlet"/>
+                                            <segue destination="zDH-vX-IWb" kind="show" identifier="ShowTeamDetails" id="team-details-segue"/>
+                                        </connections>
+                                    </tableViewCell>
+                                </prototypes>
+                            </tableView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="vDu-zF-Fre"/>
+                        <color key="backgroundColor" red="0.070588235294117646" green="0.070588235294117646" blue="0.12941176470588237" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                        <constraints>
+                            <constraint firstItem="teams-segmented-control" firstAttribute="leading" secondItem="vDu-zF-Fre" secondAttribute="leading" constant="20" id="seg-lead"/>
+                            <constraint firstItem="teams-segmented-control" firstAttribute="top" secondItem="vDu-zF-Fre" secondAttribute="top" constant="20" id="seg-top"/>
+                            <constraint firstItem="vDu-zF-Fre" firstAttribute="trailing" secondItem="teams-segmented-control" secondAttribute="trailing" constant="20" id="seg-trail"/>
+                            <constraint firstItem="subtitle-label" firstAttribute="leading" secondItem="vDu-zF-Fre" secondAttribute="leading" constant="20" id="sub-lead"/>
+                            <constraint firstItem="subtitle-label" firstAttribute="top" secondItem="teams-segmented-control" secondAttribute="bottom" constant="20" id="sub-top"/>
+                            <constraint firstItem="vDu-zF-Fre" firstAttribute="trailing" secondItem="subtitle-label" secondAttribute="trailing" constant="20" id="sub-trail"/>
+                            <constraint firstAttribute="bottom" secondItem="teams-table-view" secondAttribute="bottom" constant="83" id="table-bottom"/>
+                            <constraint firstItem="teams-table-view" firstAttribute="leading" secondItem="vDu-zF-Fre" secondAttribute="leading" id="table-lead"/>
+                            <constraint firstItem="teams-table-view" firstAttribute="top" secondItem="subtitle-label" secondAttribute="bottom" constant="20" id="table-top"/>
+                            <constraint firstItem="vDu-zF-Fre" firstAttribute="trailing" secondItem="teams-table-view" secondAttribute="trailing" id="table-trail"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" title="Teams" id="jGs-mZ-70I">
+                        <barButtonItem key="rightBarButtonItem" systemItem="add" id="add-button">
+                            <color key="tintColor" red="0.33333333333333331" green="0.38431372549019605" blue="0.96470588235294119" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                            <connections>
+                                <segue destination="create-team-nav-controller" kind="presentation" identifier="ShowCreateTeam" id="create-team-segue"/>
+                            </connections>
+                        </barButtonItem>
+                    </navigationItem>
+                    <simulatedTabBarMetrics key="simulatedBottomBarMetrics"/>
+                    <connections>
+                        <outlet property="segmentedControl" destination="teams-segmented-control" id="seg-outlet"/>
+                        <outlet property="subtitleLabel" destination="subtitle-label" id="sub-outlet"/>
+                        <outlet property="tableView" destination="teams-table-view" id="table-outlet"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="Ief-a0-LHa" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="2561.0687022900761" y="236.61971830985917"/>
+        </scene>
+        <!--Create Team-->
+        <scene sceneID="yjM-GI-5gI">
+            <objects>
+                <viewController storyboardIdentifier="CreateTeamSheetViewController" id="Kul-4S-kAf" customClass="CreateTeamSheetViewController" customModule="HackMate" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="zGK-tK-dxl">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="793"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <scrollView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="create-team-scroll">
+                                <rect key="frame" x="0.0" y="70" width="393" height="674"/>
+                                <subviews>
+                                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="create-team-content">
+                                        <rect key="frame" x="0.0" y="0.0" width="393" height="648"/>
+                                        <subviews>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Team Logo (Optional)" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="team-logo-lbl">
+                                                <rect key="frame" x="20" y="20" width="353" height="19.333333333333329"/>
+                                                <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="16"/>
+                                                <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="team-logo-container">
+                                                <rect key="frame" x="146.66666666666666" y="47.333333333333329" width="100" height="100"/>
+                                                <subviews>
+                                                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" translatesAutoresizingMaskIntoConstraints="NO" id="team-logo-imageview">
+                                                        <rect key="frame" x="0.0" y="0.0" width="100" height="100"/>
+                                                        <color key="backgroundColor" red="0.20000000000000001" green="0.22" blue="0.30000000000000004" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                        <userDefinedRuntimeAttributes>
+                                                            <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                                                <integer key="value" value="50"/>
+                                                            </userDefinedRuntimeAttribute>
+                                                        </userDefinedRuntimeAttributes>
+                                                    </imageView>
+                                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="upload-logo-btn">
+                                                        <rect key="frame" x="68" y="68.000000000000014" width="32" height="32"/>
+                                                        <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                        <constraints>
+                                                            <constraint firstAttribute="height" constant="32" id="upload-btn-height"/>
+                                                            <constraint firstAttribute="width" constant="32" id="upload-btn-width"/>
+                                                        </constraints>
+                                                        <color key="tintColor" red="0.17254901960784313" green="0.17254901960784313" blue="0.17254901960784313" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                        <state key="normal" title="Button"/>
+                                                        <buttonConfiguration key="configuration" style="plain" image="pencil.circle.fill" catalog="system">
+                                                            <preferredSymbolConfiguration key="preferredSymbolConfigurationForImage" configurationType="pointSize" pointSize="24"/>
+                                                        </buttonConfiguration>
+                                                        <userDefinedRuntimeAttributes>
+                                                            <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                                                <integer key="value" value="16"/>
+                                                            </userDefinedRuntimeAttribute>
+                                                        </userDefinedRuntimeAttributes>
+                                                        <connections>
+                                                            <action selector="uploadLogoTapped:" destination="Kul-4S-kAf" eventType="touchUpInside" id="upload-logo-action"/>
+                                                        </connections>
+                                                    </button>
+                                                </subviews>
+                                                <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" constant="100" id="logo-container-height"/>
+                                                    <constraint firstAttribute="width" constant="100" id="logo-container-width"/>
+                                                    <constraint firstAttribute="bottom" secondItem="team-logo-imageview" secondAttribute="bottom" id="logo-imageview-bottom"/>
+                                                    <constraint firstItem="team-logo-imageview" firstAttribute="leading" secondItem="team-logo-container" secondAttribute="leading" id="logo-imageview-leading"/>
+                                                    <constraint firstItem="team-logo-imageview" firstAttribute="top" secondItem="team-logo-container" secondAttribute="top" id="logo-imageview-top"/>
+                                                    <constraint firstAttribute="trailing" secondItem="team-logo-imageview" secondAttribute="trailing" id="logo-imageview-trailing"/>
+                                                    <constraint firstAttribute="bottom" secondItem="upload-logo-btn" secondAttribute="bottom" id="upload-btn-bottom"/>
+                                                    <constraint firstAttribute="trailing" secondItem="upload-logo-btn" secondAttribute="trailing" id="upload-btn-trailing"/>
+                                                </constraints>
+                                            </view>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Hackathon (Optional)" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="hackathon-lbl">
+                                                <rect key="frame" x="20" y="167.33333333333334" width="353" height="19.333333333333343"/>
+                                                <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="16"/>
+                                                <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="hackathon-dropdown-btn">
+                                                <rect key="frame" x="20" y="194.66666666666669" width="353" height="50"/>
+                                                <color key="backgroundColor" red="0.10299999999999999" green="0.11" blue="0.1939999908208847" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" constant="50" id="dropdown-btn-height"/>
+                                                </constraints>
+                                                <inset key="contentEdgeInsets" minX="16" minY="0.0" maxX="16" maxY="0.0"/>
+                                                <state key="normal" title="Button"/>
+                                                <buttonConfiguration key="configuration" style="plain" title="None">
+                                                    <fontDescription key="titleFontDescription" type="system" pointSize="16"/>
+                                                    <color key="baseForegroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                </buttonConfiguration>
+                                                <userDefinedRuntimeAttributes>
+                                                    <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                                        <integer key="value" value="12"/>
+                                                    </userDefinedRuntimeAttribute>
+                                                </userDefinedRuntimeAttributes>
+                                            </button>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Team Name" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="create-team-name-lbl">
+                                                <rect key="frame" x="20" y="260.66666666666669" width="353" height="19.333333333333314"/>
+                                                <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="16"/>
+                                                <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <textField opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" placeholder="Enter team name" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="team-name-tf">
+                                                <rect key="frame" x="20" y="288" width="353" height="50"/>
+                                                <color key="backgroundColor" red="0.10299999999999999" green="0.11" blue="0.1939999908208847" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" constant="50" id="team-name-height"/>
+                                                </constraints>
+                                                <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                <fontDescription key="fontDescription" type="system" pointSize="16"/>
+                                                <textInputTraits key="textInputTraits"/>
+                                                <userDefinedRuntimeAttributes>
+                                                    <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                                        <integer key="value" value="12"/>
+                                                    </userDefinedRuntimeAttribute>
+                                                </userDefinedRuntimeAttributes>
+                                                <connections>
+                                                    <action selector="textFieldDidChange:" destination="Kul-4S-kAf" eventType="editingChanged" id="team-name-edit-action"/>
+                                                </connections>
+                                            </textField>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="0/50" textAlignment="right" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="char-count-lbl">
+                                                <rect key="frame" x="20" y="342" width="353" height="14.333333333333314"/>
+                                                <fontDescription key="fontDescription" type="system" pointSize="12"/>
+                                                <color key="textColor" red="0.59999999999999998" green="0.59999999999999998" blue="0.59999999999999998" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Description (Optional)" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="description-lbl">
+                                                <rect key="frame" x="20" y="372.33333333333331" width="353" height="19.333333333333314"/>
+                                                <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="16"/>
+                                                <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <textView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" text="Add a description for your team..." textAlignment="natural" translatesAutoresizingMaskIntoConstraints="NO" id="description-tv">
+                                                <rect key="frame" x="20" y="399.66666666666669" width="353" height="120.00000000000006"/>
+                                                <color key="backgroundColor" red="0.10299999999999999" green="0.11" blue="0.1939999908208847" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" constant="120" id="description-height"/>
+                                                </constraints>
+                                                <color key="textColor" red="0.59999999999999998" green="0.59999999999999998" blue="0.59999999999999998" alpha="0.80000000000000004" colorSpace="custom" customColorSpace="sRGB"/>
+                                                <fontDescription key="fontDescription" type="system" pointSize="16"/>
+                                                <textInputTraits key="textInputTraits" autocapitalizationType="sentences"/>
+                                                <userDefinedRuntimeAttributes>
+                                                    <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                                        <integer key="value" value="12"/>
+                                                    </userDefinedRuntimeAttribute>
+                                                </userDefinedRuntimeAttributes>
+                                            </textView>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="0/500" textAlignment="right" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="desc-char-count-lbl">
+                                                <rect key="frame" x="20" y="523.66666666666663" width="353" height="14.333333333333371"/>
+                                                <fontDescription key="fontDescription" type="system" pointSize="12"/>
+                                                <color key="textColor" red="0.59999999999999998" green="0.59999999999999998" blue="0.59999999999999998" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="create-team-btn">
+                                                <rect key="frame" x="20" y="568" width="353" height="50"/>
+                                                <color key="backgroundColor" red="0.33333333333333331" green="0.38431372549019605" blue="0.96470588235294119" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" constant="50" id="create-btn-height"/>
+                                                </constraints>
+                                                <state key="normal" title="Button"/>
+                                                <buttonConfiguration key="configuration" style="plain" title="Create Team">
+                                                    <fontDescription key="titleFontDescription" type="system" weight="semibold" pointSize="16"/>
+                                                    <color key="baseForegroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                </buttonConfiguration>
+                                                <userDefinedRuntimeAttributes>
+                                                    <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                                        <integer key="value" value="12"/>
+                                                    </userDefinedRuntimeAttribute>
+                                                </userDefinedRuntimeAttributes>
+                                                <connections>
+                                                    <action selector="createTeamTapped:" destination="Kul-4S-kAf" eventType="touchUpInside" id="create-btn-action"/>
+                                                </connections>
+                                            </button>
+                                        </subviews>
+                                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <constraints>
+                                            <constraint firstItem="char-count-lbl" firstAttribute="leading" secondItem="create-team-content" secondAttribute="leading" constant="20" id="char-lbl-lead"/>
+                                            <constraint firstItem="char-count-lbl" firstAttribute="top" secondItem="team-name-tf" secondAttribute="bottom" constant="4" id="char-lbl-top"/>
+                                            <constraint firstAttribute="trailing" secondItem="char-count-lbl" secondAttribute="trailing" constant="20" id="char-lbl-trail"/>
+                                            <constraint firstAttribute="bottom" secondItem="create-team-btn" secondAttribute="bottom" constant="30" id="create-btn-bottom"/>
+                                            <constraint firstItem="create-team-btn" firstAttribute="leading" secondItem="create-team-content" secondAttribute="leading" constant="20" id="create-btn-lead"/>
+                                            <constraint firstItem="create-team-btn" firstAttribute="top" secondItem="desc-char-count-lbl" secondAttribute="bottom" constant="30" id="create-btn-top"/>
+                                            <constraint firstAttribute="trailing" secondItem="create-team-btn" secondAttribute="trailing" constant="20" id="create-btn-trail"/>
+                                            <constraint firstItem="create-team-name-lbl" firstAttribute="leading" secondItem="create-team-content" secondAttribute="leading" constant="20" id="create-team-lbl-lead"/>
+                                            <constraint firstItem="create-team-name-lbl" firstAttribute="top" secondItem="hackathon-dropdown-btn" secondAttribute="bottom" constant="16" id="create-team-lbl-top"/>
+                                            <constraint firstAttribute="trailing" secondItem="create-team-name-lbl" secondAttribute="trailing" constant="20" id="create-team-lbl-trail"/>
+                                            <constraint firstItem="desc-char-count-lbl" firstAttribute="leading" secondItem="create-team-content" secondAttribute="leading" constant="20" id="desc-char-lbl-lead"/>
+                                            <constraint firstItem="desc-char-count-lbl" firstAttribute="top" secondItem="description-tv" secondAttribute="bottom" constant="4" id="desc-char-lbl-top"/>
+                                            <constraint firstAttribute="trailing" secondItem="desc-char-count-lbl" secondAttribute="trailing" constant="20" id="desc-char-lbl-trail"/>
+                                            <constraint firstItem="description-lbl" firstAttribute="leading" secondItem="create-team-content" secondAttribute="leading" constant="20" id="desc-lbl-lead"/>
+                                            <constraint firstItem="description-lbl" firstAttribute="top" secondItem="char-count-lbl" secondAttribute="bottom" constant="16" id="desc-lbl-top"/>
+                                            <constraint firstAttribute="trailing" secondItem="description-lbl" secondAttribute="trailing" constant="20" id="desc-lbl-trail"/>
+                                            <constraint firstItem="description-tv" firstAttribute="leading" secondItem="create-team-content" secondAttribute="leading" constant="20" id="desc-tv-lead"/>
+                                            <constraint firstItem="description-tv" firstAttribute="top" secondItem="description-lbl" secondAttribute="bottom" constant="8" id="desc-tv-top"/>
+                                            <constraint firstAttribute="trailing" secondItem="description-tv" secondAttribute="trailing" constant="20" id="desc-tv-trail"/>
+                                            <constraint firstItem="hackathon-dropdown-btn" firstAttribute="leading" secondItem="create-team-content" secondAttribute="leading" constant="20" id="dropdown-btn-lead"/>
+                                            <constraint firstItem="hackathon-dropdown-btn" firstAttribute="top" secondItem="hackathon-lbl" secondAttribute="bottom" constant="8" id="dropdown-btn-top"/>
+                                            <constraint firstAttribute="trailing" secondItem="hackathon-dropdown-btn" secondAttribute="trailing" constant="20" id="dropdown-btn-trail"/>
+                                            <constraint firstItem="hackathon-lbl" firstAttribute="leading" secondItem="create-team-content" secondAttribute="leading" constant="20" id="hack-lbl-lead"/>
+                                            <constraint firstItem="hackathon-lbl" firstAttribute="top" secondItem="team-logo-container" secondAttribute="bottom" constant="20" id="hack-lbl-top"/>
+                                            <constraint firstAttribute="trailing" secondItem="hackathon-lbl" secondAttribute="trailing" constant="20" id="hack-lbl-trail"/>
+                                            <constraint firstItem="team-logo-container" firstAttribute="centerX" secondItem="create-team-content" secondAttribute="centerX" id="team-logo-container-centerx"/>
+                                            <constraint firstItem="team-logo-container" firstAttribute="top" secondItem="team-logo-lbl" secondAttribute="bottom" constant="8" id="team-logo-container-top"/>
+                                            <constraint firstItem="team-logo-lbl" firstAttribute="leading" secondItem="create-team-content" secondAttribute="leading" constant="20" id="team-logo-lbl-lead"/>
+                                            <constraint firstItem="team-logo-lbl" firstAttribute="top" secondItem="create-team-content" secondAttribute="top" constant="20" id="team-logo-lbl-top"/>
+                                            <constraint firstAttribute="trailing" secondItem="team-logo-lbl" secondAttribute="trailing" constant="20" id="team-logo-lbl-trail"/>
+                                            <constraint firstItem="team-name-tf" firstAttribute="leading" secondItem="create-team-content" secondAttribute="leading" constant="20" id="team-tf-lead"/>
+                                            <constraint firstItem="team-name-tf" firstAttribute="top" secondItem="create-team-name-lbl" secondAttribute="bottom" constant="8" id="team-tf-top"/>
+                                            <constraint firstAttribute="trailing" secondItem="team-name-tf" secondAttribute="trailing" constant="20" id="team-tf-trail"/>
+                                        </constraints>
+                                    </view>
+                                </subviews>
+                                <constraints>
+                                    <constraint firstAttribute="bottom" secondItem="create-team-content" secondAttribute="bottom" id="create-content-bottom"/>
+                                    <constraint firstItem="create-team-content" firstAttribute="leading" secondItem="create-team-scroll" secondAttribute="leading" id="create-content-lead"/>
+                                    <constraint firstItem="create-team-content" firstAttribute="top" secondItem="create-team-scroll" secondAttribute="top" id="create-content-top"/>
+                                    <constraint firstItem="create-team-content" firstAttribute="trailing" secondItem="create-team-scroll" secondAttribute="trailing" id="create-content-trail"/>
+                                    <constraint firstItem="create-team-content" firstAttribute="width" secondItem="create-team-scroll" secondAttribute="width" id="create-content-width"/>
+                                </constraints>
+                            </scrollView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="WeY-8M-lIS"/>
+                        <color key="backgroundColor" red="0.070588235289999995" green="0.070588235289999995" blue="0.12941176469999999" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                        <constraints>
+                            <constraint firstItem="WeY-8M-lIS" firstAttribute="bottom" secondItem="create-team-scroll" secondAttribute="bottom" constant="49" id="create-scroll-bottom"/>
+                            <constraint firstItem="create-team-scroll" firstAttribute="leading" secondItem="WeY-8M-lIS" secondAttribute="leading" id="create-scroll-lead"/>
+                            <constraint firstItem="create-team-scroll" firstAttribute="top" secondItem="WeY-8M-lIS" secondAttribute="top" id="create-scroll-top"/>
+                            <constraint firstItem="WeY-8M-lIS" firstAttribute="trailing" secondItem="create-team-scroll" secondAttribute="trailing" id="create-scroll-trail"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" title="Create Team" id="create-team-nav">
+                        <barButtonItem key="leftBarButtonItem" systemItem="cancel" id="cancel-btn">
+                            <color key="tintColor" red="0.33333333333333331" green="0.38431372549019605" blue="0.96470588235294119" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                            <connections>
+                                <action selector="cancelTapped:" destination="Kul-4S-kAf" id="cancel-action"/>
+                            </connections>
+                        </barButtonItem>
+                    </navigationItem>
+                    <connections>
+                        <outlet property="charCountLabel" destination="char-count-lbl" id="char-count-outlet"/>
+                        <outlet property="createButton" destination="create-team-btn" id="create-btn-outlet"/>
+                        <outlet property="descCharCountLabel" destination="desc-char-count-lbl" id="desc-char-outlet"/>
+                        <outlet property="descriptionLabel" destination="description-lbl" id="desc-lbl-outlet"/>
+                        <outlet property="descriptionTextView" destination="description-tv" id="desc-tv-outlet"/>
+                        <outlet property="hackathonDropdownButton" destination="hackathon-dropdown-btn" id="dropdown-btn-outlet"/>
+                        <outlet property="hackathonLabel" destination="hackathon-lbl" id="hack-lbl-outlet"/>
+                        <outlet property="teamLogoImageView" destination="team-logo-imageview" id="team-logo-imageview-outlet"/>
+                        <outlet property="teamLogoLabel" destination="team-logo-lbl" id="team-logo-lbl-outlet"/>
+                        <outlet property="teamNameLabel" destination="create-team-name-lbl" id="team-lbl-outlet"/>
+                        <outlet property="teamNameTextField" destination="team-name-tf" id="team-tf-outlet"/>
+                        <outlet property="uploadLogoButton" destination="upload-logo-btn" id="upload-logo-btn-outlet"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="DxB-0w-KAC" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="3495" y="1010"/>
+        </scene>
+        <!--Invite Member View Controller-->
+        <scene sceneID="GKS-sp-ueE">
+            <objects>
+                <viewController storyboardIdentifier="InviteMemberViewController" modalTransitionStyle="crossDissolve" modalPresentationStyle="overFullScreen" id="Ctb-ly-caT" customClass="InviteMemberViewController" customModule="HackMate" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="aQs-6q-Abb">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="invite-container-view">
+                                <rect key="frame" x="30" y="273" width="333" height="306.33333333333326"/>
+                                <subviews>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="invite-close-btn">
+                                        <rect key="frame" x="20" y="20" width="30" height="30"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="30" id="invite-close-height"/>
+                                            <constraint firstAttribute="width" constant="30" id="invite-close-width"/>
+                                        </constraints>
+                                        <color key="tintColor" red="0.59999999999999998" green="0.59999999999999998" blue="0.59999999999999998" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                        <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                                        <state key="normal" title="Button"/>
+                                        <buttonConfiguration key="configuration" style="plain" image="xmark" catalog="system"/>
+                                        <connections>
+                                            <action selector="closeButtonTapped:" destination="Ctb-ly-caT" eventType="touchUpInside" id="invite-close-action"/>
+                                        </connections>
+                                    </button>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Invite Member" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="invite-title-lbl">
+                                        <rect key="frame" x="20" y="23" width="293" height="24"/>
+                                        <fontDescription key="fontDescription" type="boldSystem" pointSize="20"/>
+                                        <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Username" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="invite-username-lbl">
+                                        <rect key="frame" x="20" y="87" width="293" height="19.333333333333329"/>
+                                        <fontDescription key="fontDescription" type="system" weight="medium" pointSize="16"/>
+                                        <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <textField opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" placeholder="Enter username" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="invite-username-tf">
+                                        <rect key="frame" x="20" y="118.33333333333331" width="293" height="50"/>
+                                        <color key="backgroundColor" red="0.14901960784313725" green="0.16078431372549021" blue="0.22745098039215686" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="50" id="invite-username-height"/>
+                                        </constraints>
+                                        <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <fontDescription key="fontDescription" type="system" pointSize="16"/>
+                                        <textInputTraits key="textInputTraits" autocorrectionType="no"/>
+                                        <userDefinedRuntimeAttributes>
+                                            <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                                <integer key="value" value="12"/>
+                                            </userDefinedRuntimeAttribute>
+                                        </userDefinedRuntimeAttributes>
+                                    </textField>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="The user will receive a team invitation" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="invite-helper-lbl">
+                                        <rect key="frame" x="20" y="180.33333333333331" width="293" height="16"/>
+                                        <fontDescription key="fontDescription" type="system" pointSize="13"/>
+                                        <color key="textColor" red="0.59999999999999998" green="0.59999999999999998" blue="0.59999999999999998" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="invite-send-btn">
+                                        <rect key="frame" x="20" y="226.33333333333331" width="293" height="50"/>
+                                        <color key="backgroundColor" red="0.33333333333333331" green="0.38431372549019605" blue="0.96470588235294119" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="50" id="invite-send-height"/>
+                                        </constraints>
+                                        <state key="normal" title="Button"/>
+                                        <buttonConfiguration key="configuration" style="plain" title="Send Invite">
+                                            <fontDescription key="titleFontDescription" type="system" weight="semibold" pointSize="16"/>
+                                            <color key="baseForegroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        </buttonConfiguration>
+                                        <userDefinedRuntimeAttributes>
+                                            <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                                <integer key="value" value="12"/>
+                                            </userDefinedRuntimeAttribute>
+                                        </userDefinedRuntimeAttributes>
+                                        <connections>
+                                            <action selector="sendInviteButtonTapped:" destination="Ctb-ly-caT" eventType="touchUpInside" id="invite-send-action"/>
+                                        </connections>
+                                    </button>
+                                </subviews>
+                                <color key="backgroundColor" red="0.070588235289999995" green="0.070588235289999995" blue="0.12941176469999999" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                <constraints>
+                                    <constraint firstItem="invite-close-btn" firstAttribute="leading" secondItem="invite-container-view" secondAttribute="leading" constant="20" id="invite-close-lead"/>
+                                    <constraint firstItem="invite-close-btn" firstAttribute="top" secondItem="invite-container-view" secondAttribute="top" constant="20" id="invite-close-top"/>
+                                    <constraint firstItem="invite-helper-lbl" firstAttribute="leading" secondItem="invite-container-view" secondAttribute="leading" constant="20" id="invite-helper-lead"/>
+                                    <constraint firstItem="invite-helper-lbl" firstAttribute="top" secondItem="invite-username-tf" secondAttribute="bottom" constant="12" id="invite-helper-top"/>
+                                    <constraint firstAttribute="trailing" secondItem="invite-helper-lbl" secondAttribute="trailing" constant="20" id="invite-helper-trail"/>
+                                    <constraint firstAttribute="bottom" secondItem="invite-send-btn" secondAttribute="bottom" constant="30" id="invite-send-bottom"/>
+                                    <constraint firstItem="invite-send-btn" firstAttribute="leading" secondItem="invite-container-view" secondAttribute="leading" constant="20" id="invite-send-lead"/>
+                                    <constraint firstItem="invite-send-btn" firstAttribute="top" secondItem="invite-helper-lbl" secondAttribute="bottom" constant="30" id="invite-send-top"/>
+                                    <constraint firstAttribute="trailing" secondItem="invite-send-btn" secondAttribute="trailing" constant="20" id="invite-send-trail"/>
+                                    <constraint firstItem="invite-title-lbl" firstAttribute="centerX" secondItem="invite-container-view" secondAttribute="centerX" id="invite-title-centerx"/>
+                                    <constraint firstItem="invite-title-lbl" firstAttribute="centerY" secondItem="invite-close-btn" secondAttribute="centerY" id="invite-title-centery"/>
+                                    <constraint firstItem="invite-title-lbl" firstAttribute="leading" secondItem="invite-container-view" secondAttribute="leading" constant="20" id="invite-title-lead"/>
+                                    <constraint firstAttribute="trailing" secondItem="invite-title-lbl" secondAttribute="trailing" constant="20" id="invite-title-trail"/>
+                                    <constraint firstItem="invite-username-lbl" firstAttribute="leading" secondItem="invite-container-view" secondAttribute="leading" constant="20" id="invite-username-lbl-lead"/>
+                                    <constraint firstItem="invite-username-lbl" firstAttribute="top" secondItem="invite-title-lbl" secondAttribute="bottom" constant="40" id="invite-username-lbl-top"/>
+                                    <constraint firstAttribute="trailing" secondItem="invite-username-lbl" secondAttribute="trailing" constant="20" id="invite-username-lbl-trail"/>
+                                    <constraint firstItem="invite-username-tf" firstAttribute="leading" secondItem="invite-container-view" secondAttribute="leading" constant="20" id="invite-username-tf-lead"/>
+                                    <constraint firstItem="invite-username-tf" firstAttribute="top" secondItem="invite-username-lbl" secondAttribute="bottom" constant="12" id="invite-username-tf-top"/>
+                                    <constraint firstAttribute="trailing" secondItem="invite-username-tf" secondAttribute="trailing" constant="20" id="invite-username-tf-trail"/>
+                                </constraints>
+                                <userDefinedRuntimeAttributes>
+                                    <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                        <integer key="value" value="20"/>
+                                    </userDefinedRuntimeAttribute>
+                                </userDefinedRuntimeAttributes>
+                            </view>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="4dt-BX-uho"/>
+                        <color key="backgroundColor" white="0.0" alpha="0.5" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <constraints>
+                            <constraint firstItem="4dt-BX-uho" firstAttribute="bottom" relation="greaterThanOrEqual" secondItem="invite-container-view" secondAttribute="bottom" constant="20" id="invite-container-bottom-safe"/>
+                            <constraint firstItem="invite-container-view" firstAttribute="centerX" secondItem="aQs-6q-Abb" secondAttribute="centerX" id="invite-container-centerx"/>
+                            <constraint firstItem="invite-container-view" firstAttribute="centerY" secondItem="aQs-6q-Abb" secondAttribute="centerY" id="invite-container-centery"/>
+                            <constraint firstItem="invite-container-view" firstAttribute="leading" secondItem="aQs-6q-Abb" secondAttribute="leading" constant="30" id="invite-container-lead"/>
+                            <constraint firstItem="invite-container-view" firstAttribute="top" relation="greaterThanOrEqual" secondItem="4dt-BX-uho" secondAttribute="top" constant="20" id="invite-container-top-safe"/>
+                            <constraint firstAttribute="trailing" secondItem="invite-container-view" secondAttribute="trailing" constant="30" id="invite-container-trail"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="closeButton" destination="invite-close-btn" id="invite-close-outlet"/>
+                        <outlet property="containerView" destination="invite-container-view" id="invite-container-outlet"/>
+                        <outlet property="helperLabel" destination="invite-helper-lbl" id="invite-helper-outlet"/>
+                        <outlet property="sendInviteButton" destination="invite-send-btn" id="invite-send-outlet"/>
+                        <outlet property="titleLabel" destination="invite-title-lbl" id="invite-title-outlet"/>
+                        <outlet property="usernameLabel" destination="invite-username-lbl" id="invite-username-lbl-outlet"/>
+                        <outlet property="usernameTextField" destination="invite-username-tf" id="invite-username-tf-outlet"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="okh-32-wvA" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="4417" y="1010"/>
+        </scene>
+        <!--Team Invitation Response View Controller-->
+        <scene sceneID="RIn-EM-uRV">
+            <objects>
+                <viewController storyboardIdentifier="TeamInvitationResponseViewController" id="spI-Rh-1Gb" customClass="TeamInvitationResponseViewController" customModule="HackMate" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="qgs-8w-aOb">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="response-close-btn">
+                                <rect key="frame" x="20" y="134" width="24" height="24"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="24" id="response-close-height"/>
+                                    <constraint firstAttribute="width" constant="24" id="response-close-width"/>
+                                </constraints>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" image="xmark" catalog="system">
+                                    <preferredSymbolConfiguration key="preferredSymbolConfigurationForImage" configurationType="pointSize" pointSize="16"/>
+                                    <color key="baseForegroundColor" red="0.59999999999999998" green="0.59999999999999998" blue="0.59999999999999998" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                </buttonConfiguration>
+                                <connections>
+                                    <action selector="closeButtonTapped:" destination="spI-Rh-1Gb" eventType="touchUpInside" id="response-close-action"/>
+                                </connections>
+                            </button>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Team Invitation" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="response-title-header">
+                                <rect key="frame" x="20" y="134" width="353" height="24"/>
+                                <fontDescription key="fontDescription" type="boldSystem" pointSize="20"/>
+                                <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <scrollView clipsSubviews="YES" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="response-scroll-view">
+                                <rect key="frame" x="0.0" y="178" width="393" height="674"/>
+                                <subviews>
+                                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="response-content-view">
+                                        <rect key="frame" x="0.0" y="0.0" width="393" height="482"/>
+                                        <subviews>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Team Name" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="response-team-name">
+                                                <rect key="frame" x="20" y="20" width="353" height="24"/>
+                                                <fontDescription key="fontDescription" type="boldSystem" pointSize="20"/>
+                                                <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Hackathon Name" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="response-hackathon-name">
+                                                <rect key="frame" x="20" y="52" width="353" height="17"/>
+                                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                                <color key="textColor" red="0.59999999999999998" green="0.59999999999999998" blue="0.59999999999999998" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="0 members" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="response-member-count">
+                                                <rect key="frame" x="20" y="77" width="353" height="17"/>
+                                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                                <color key="textColor" red="0.59999999999999998" green="0.59999999999999998" blue="0.59999999999999998" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Team Members" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="response-members-header">
+                                                <rect key="frame" x="20" y="114" width="353" height="20"/>
+                                                <fontDescription key="fontDescription" type="boldSystem" pointSize="16"/>
+                                                <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <tableView clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" scrollEnabled="NO" dataMode="prototypes" style="plain" separatorStyle="none" rowHeight="-1" estimatedRowHeight="-1" sectionHeaderHeight="-1" estimatedSectionHeaderHeight="-1" sectionFooterHeight="-1" estimatedSectionFooterHeight="-1" translatesAutoresizingMaskIntoConstraints="NO" id="response-members-table">
+                                                <rect key="frame" x="20" y="142" width="353" height="0.0"/>
+                                                <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" id="response-members-table-height"/>
+                                                </constraints>
+                                            </tableView>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Team Information" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="response-info-header">
+                                                <rect key="frame" x="20" y="162" width="353" height="20"/>
+                                                <fontDescription key="fontDescription" type="boldSystem" pointSize="16"/>
+                                                <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="response-info-container">
+                                                <rect key="frame" x="20" y="202" width="353" height="100"/>
+                                                <subviews>
+                                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Created On:" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="response-created-label">
+                                                        <rect key="frame" x="12" y="12" width="329" height="17"/>
+                                                        <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                                        <color key="textColor" red="0.59999999999999998" green="0.59999999999999998" blue="0.59999999999999998" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                        <nil key="highlightedColor"/>
+                                                    </label>
+                                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Date" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="response-created-date">
+                                                        <rect key="frame" x="12" y="37" width="329" height="17"/>
+                                                        <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                                        <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                        <nil key="highlightedColor"/>
+                                                    </label>
+                                                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="response-separator">
+                                                        <rect key="frame" x="12" y="62" width="329" height="1"/>
+                                                        <color key="backgroundColor" red="0.20000000000000001" green="0.20000000000000001" blue="0.20000000000000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                        <constraints>
+                                                            <constraint firstAttribute="height" constant="1" id="response-separator-height"/>
+                                                        </constraints>
+                                                    </view>
+                                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Max Members:" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="response-max-members-label">
+                                                        <rect key="frame" x="12" y="71" width="329" height="17"/>
+                                                        <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                                        <color key="textColor" red="0.59999999999999998" green="0.59999999999999998" blue="0.59999999999999998" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                        <nil key="highlightedColor"/>
+                                                    </label>
+                                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="0" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="response-max-members-value">
+                                                        <rect key="frame" x="12" y="71" width="329" height="17"/>
+                                                        <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                                        <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                        <nil key="highlightedColor"/>
+                                                    </label>
+                                                </subviews>
+                                                <color key="backgroundColor" red="0.10196078431372549" green="0.10980392156862745" blue="0.19215686274509805" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                <constraints>
+                                                    <constraint firstItem="response-created-date" firstAttribute="leading" secondItem="response-info-container" secondAttribute="leading" constant="12" id="response-created-date-leading"/>
+                                                    <constraint firstItem="response-created-date" firstAttribute="top" secondItem="response-created-label" secondAttribute="bottom" constant="8" id="response-created-date-top"/>
+                                                    <constraint firstAttribute="trailing" secondItem="response-created-date" secondAttribute="trailing" constant="12" id="response-created-date-trailing"/>
+                                                    <constraint firstItem="response-created-label" firstAttribute="leading" secondItem="response-info-container" secondAttribute="leading" constant="12" id="response-created-label-leading"/>
+                                                    <constraint firstItem="response-created-label" firstAttribute="top" secondItem="response-info-container" secondAttribute="top" constant="12" id="response-created-label-top"/>
+                                                    <constraint firstAttribute="trailing" secondItem="response-created-label" secondAttribute="trailing" constant="12" id="response-created-label-trailing"/>
+                                                    <constraint firstAttribute="height" constant="100" id="response-info-container-height"/>
+                                                    <constraint firstItem="response-max-members-label" firstAttribute="leading" secondItem="response-info-container" secondAttribute="leading" constant="12" id="response-max-members-label-leading"/>
+                                                    <constraint firstItem="response-max-members-label" firstAttribute="top" secondItem="response-separator" secondAttribute="bottom" constant="8" id="response-max-members-label-top"/>
+                                                    <constraint firstAttribute="trailing" secondItem="response-max-members-label" secondAttribute="trailing" constant="12" id="response-max-members-label-trailing"/>
+                                                    <constraint firstAttribute="bottom" secondItem="response-max-members-value" secondAttribute="bottom" constant="12" id="response-max-members-value-bottom"/>
+                                                    <constraint firstItem="response-max-members-value" firstAttribute="leading" secondItem="response-info-container" secondAttribute="leading" constant="12" id="response-max-members-value-leading"/>
+                                                    <constraint firstItem="response-max-members-value" firstAttribute="top" secondItem="response-separator" secondAttribute="bottom" constant="8" id="response-max-members-value-top"/>
+                                                    <constraint firstAttribute="trailing" secondItem="response-max-members-value" secondAttribute="trailing" constant="12" id="response-max-members-value-trailing"/>
+                                                    <constraint firstItem="response-separator" firstAttribute="leading" secondItem="response-info-container" secondAttribute="leading" constant="12" id="response-separator-leading"/>
+                                                    <constraint firstItem="response-separator" firstAttribute="top" secondItem="response-created-date" secondAttribute="bottom" constant="8" id="response-separator-top"/>
+                                                    <constraint firstAttribute="trailing" secondItem="response-separator" secondAttribute="trailing" constant="12" id="response-separator-trailing"/>
+                                                </constraints>
+                                                <userDefinedRuntimeAttributes>
+                                                    <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                                        <integer key="value" value="12"/>
+                                                    </userDefinedRuntimeAttribute>
+                                                </userDefinedRuntimeAttributes>
+                                            </view>
+                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="response-accept-btn">
+                                                <rect key="frame" x="20" y="332" width="353" height="50"/>
+                                                <color key="backgroundColor" red="0.33333333333333331" green="0.38431372549019605" blue="0.96470588235294119" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" constant="50" id="response-accept-height"/>
+                                                </constraints>
+                                                <fontDescription key="fontDescription" type="boldSystem" pointSize="16"/>
+                                                <state key="normal" title="Accept Invitation">
+                                                    <color key="titleColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                </state>
+                                                <userDefinedRuntimeAttributes>
+                                                    <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                                        <integer key="value" value="12"/>
+                                                    </userDefinedRuntimeAttribute>
+                                                </userDefinedRuntimeAttributes>
+                                                <connections>
+                                                    <action selector="acceptButtonTapped:" destination="spI-Rh-1Gb" eventType="touchUpInside" id="response-accept-action"/>
+                                                </connections>
+                                            </button>
+                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="response-decline-btn">
+                                                <rect key="frame" x="20" y="402" width="353" height="50"/>
+                                                <color key="backgroundColor" red="0.10196078431372549" green="0.10980392156862745" blue="0.19215686274509805" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" constant="50" id="response-decline-height"/>
+                                                </constraints>
+                                                <fontDescription key="fontDescription" type="boldSystem" pointSize="16"/>
+                                                <state key="normal" title="Decline">
+                                                    <color key="titleColor" red="0.86699999999999999" green="0.28999999999999998" blue="0.28999999999999998" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                </state>
+                                                <userDefinedRuntimeAttributes>
+                                                    <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                                        <integer key="value" value="12"/>
+                                                    </userDefinedRuntimeAttribute>
+                                                </userDefinedRuntimeAttributes>
+                                                <connections>
+                                                    <action selector="declineButtonTapped:" destination="spI-Rh-1Gb" eventType="touchUpInside" id="response-decline-action"/>
+                                                </connections>
+                                            </button>
+                                        </subviews>
+                                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <constraints>
+                                            <constraint firstItem="response-accept-btn" firstAttribute="leading" secondItem="response-content-view" secondAttribute="leading" constant="20" id="response-accept-btn-leading"/>
+                                            <constraint firstItem="response-accept-btn" firstAttribute="top" secondItem="response-info-container" secondAttribute="bottom" constant="30" id="response-accept-btn-top"/>
+                                            <constraint firstAttribute="trailing" secondItem="response-accept-btn" secondAttribute="trailing" constant="20" id="response-accept-btn-trailing"/>
+                                            <constraint firstAttribute="bottom" secondItem="response-decline-btn" secondAttribute="bottom" constant="30" id="response-decline-btn-bottom"/>
+                                            <constraint firstItem="response-decline-btn" firstAttribute="leading" secondItem="response-content-view" secondAttribute="leading" constant="20" id="response-decline-btn-leading"/>
+                                            <constraint firstItem="response-decline-btn" firstAttribute="top" secondItem="response-accept-btn" secondAttribute="bottom" constant="20" id="response-decline-btn-top"/>
+                                            <constraint firstAttribute="trailing" secondItem="response-decline-btn" secondAttribute="trailing" constant="20" id="response-decline-btn-trailing"/>
+                                            <constraint firstItem="response-hackathon-name" firstAttribute="leading" secondItem="response-content-view" secondAttribute="leading" constant="20" id="response-hackathon-name-leading"/>
+                                            <constraint firstItem="response-hackathon-name" firstAttribute="top" secondItem="response-team-name" secondAttribute="bottom" constant="8" id="response-hackathon-name-top"/>
+                                            <constraint firstAttribute="trailing" secondItem="response-hackathon-name" secondAttribute="trailing" constant="20" id="response-hackathon-name-trailing"/>
+                                            <constraint firstItem="response-info-container" firstAttribute="leading" secondItem="response-content-view" secondAttribute="leading" constant="20" id="response-info-container-leading"/>
+                                            <constraint firstItem="response-info-container" firstAttribute="top" secondItem="response-info-header" secondAttribute="bottom" constant="20" id="response-info-container-top"/>
+                                            <constraint firstAttribute="trailing" secondItem="response-info-container" secondAttribute="trailing" constant="20" id="response-info-container-trailing"/>
+                                            <constraint firstItem="response-info-header" firstAttribute="leading" secondItem="response-content-view" secondAttribute="leading" constant="20" id="response-info-header-leading"/>
+                                            <constraint firstItem="response-info-header" firstAttribute="top" secondItem="response-members-table" secondAttribute="bottom" constant="20" id="response-info-header-top"/>
+                                            <constraint firstAttribute="trailing" secondItem="response-info-header" secondAttribute="trailing" constant="20" id="response-info-header-trailing"/>
+                                            <constraint firstItem="response-member-count" firstAttribute="leading" secondItem="response-content-view" secondAttribute="leading" constant="20" id="response-member-count-leading"/>
+                                            <constraint firstItem="response-member-count" firstAttribute="top" secondItem="response-hackathon-name" secondAttribute="bottom" constant="8" id="response-member-count-top"/>
+                                            <constraint firstAttribute="trailing" secondItem="response-member-count" secondAttribute="trailing" constant="20" id="response-member-count-trailing"/>
+                                            <constraint firstItem="response-members-header" firstAttribute="leading" secondItem="response-content-view" secondAttribute="leading" constant="20" id="response-members-header-leading"/>
+                                            <constraint firstItem="response-members-header" firstAttribute="top" secondItem="response-member-count" secondAttribute="bottom" constant="20" id="response-members-header-top"/>
+                                            <constraint firstAttribute="trailing" secondItem="response-members-header" secondAttribute="trailing" constant="20" id="response-members-header-trailing"/>
+                                            <constraint firstItem="response-members-table" firstAttribute="leading" secondItem="response-content-view" secondAttribute="leading" constant="20" id="response-members-table-leading"/>
+                                            <constraint firstItem="response-members-table" firstAttribute="top" secondItem="response-members-header" secondAttribute="bottom" constant="8" id="response-members-table-top"/>
+                                            <constraint firstAttribute="trailing" secondItem="response-members-table" secondAttribute="trailing" constant="20" id="response-members-table-trailing"/>
+                                            <constraint firstItem="response-team-name" firstAttribute="leading" secondItem="response-content-view" secondAttribute="leading" constant="20" id="response-team-name-leading"/>
+                                            <constraint firstItem="response-team-name" firstAttribute="top" secondItem="response-content-view" secondAttribute="top" constant="20" id="response-team-name-top"/>
+                                            <constraint firstAttribute="trailing" secondItem="response-team-name" secondAttribute="trailing" constant="20" id="response-team-name-trailing"/>
+                                        </constraints>
+                                    </view>
+                                </subviews>
+                                <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <constraints>
+                                    <constraint firstItem="response-content-view" firstAttribute="bottom" secondItem="response-scroll-view" secondAttribute="bottom" id="response-content-bottom"/>
+                                    <constraint firstItem="response-content-view" firstAttribute="height" secondItem="response-scroll-view" secondAttribute="height" priority="250" id="response-content-height"/>
+                                    <constraint firstItem="response-content-view" firstAttribute="leading" secondItem="response-scroll-view" secondAttribute="leading" id="response-content-leading"/>
+                                    <constraint firstItem="response-content-view" firstAttribute="top" secondItem="response-scroll-view" secondAttribute="top" id="response-content-top"/>
+                                    <constraint firstItem="response-content-view" firstAttribute="trailing" secondItem="response-scroll-view" secondAttribute="trailing" id="response-content-trailing"/>
+                                    <constraint firstItem="response-content-view" firstAttribute="width" secondItem="response-scroll-view" secondAttribute="width" id="response-content-width"/>
+                                </constraints>
+                            </scrollView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="M4j-hE-nG4"/>
+                        <color key="backgroundColor" red="0.070588235294117646" green="0.070588235294117646" blue="0.12941176470588237" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                        <constraints>
+                            <constraint firstItem="response-close-btn" firstAttribute="leading" secondItem="M4j-hE-nG4" secondAttribute="leading" constant="20" id="response-close-leading"/>
+                            <constraint firstItem="response-close-btn" firstAttribute="top" secondItem="M4j-hE-nG4" secondAttribute="top" constant="16" id="response-close-top"/>
+                            <constraint firstAttribute="bottom" secondItem="response-scroll-view" secondAttribute="bottom" id="response-scroll-bottom"/>
+                            <constraint firstItem="response-scroll-view" firstAttribute="leading" secondItem="qgs-8w-aOb" secondAttribute="leading" id="response-scroll-leading"/>
+                            <constraint firstItem="response-scroll-view" firstAttribute="top" secondItem="response-title-header" secondAttribute="bottom" constant="20" id="response-scroll-top"/>
+                            <constraint firstAttribute="trailing" secondItem="response-scroll-view" secondAttribute="trailing" id="response-scroll-trailing"/>
+                            <constraint firstItem="response-title-header" firstAttribute="leading" secondItem="qgs-8w-aOb" secondAttribute="leading" constant="20" id="response-title-leading"/>
+                            <constraint firstItem="response-title-header" firstAttribute="top" secondItem="M4j-hE-nG4" secondAttribute="top" constant="16" id="response-title-top"/>
+                            <constraint firstAttribute="trailing" secondItem="response-title-header" secondAttribute="trailing" constant="20" id="response-title-trailing"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="acceptButton" destination="response-accept-btn" id="response-accept-outlet"/>
+                        <outlet property="closeButton" destination="response-close-btn" id="response-close-outlet"/>
+                        <outlet property="contentView" destination="response-content-view" id="response-content-outlet"/>
+                        <outlet property="createdDateLabel" destination="response-created-date" id="response-created-date-outlet"/>
+                        <outlet property="createdOnLabel" destination="response-created-label" id="response-created-label-outlet"/>
+                        <outlet property="declineButton" destination="response-decline-btn" id="response-decline-outlet"/>
+                        <outlet property="hackathonNameLabel" destination="response-hackathon-name" id="response-hackathon-outlet"/>
+                        <outlet property="infoContainerView" destination="response-info-container" id="response-info-container-outlet"/>
+                        <outlet property="maxMembersLabelText" destination="response-max-members-label" id="response-max-label-outlet"/>
+                        <outlet property="maxMembersValueLabel" destination="response-max-members-value" id="response-max-value-outlet"/>
+                        <outlet property="memberCountLabel" destination="response-member-count" id="response-member-count-outlet"/>
+                        <outlet property="membersHeaderLabel" destination="response-members-header" id="response-members-header-outlet"/>
+                        <outlet property="membersTableHeightConstraint" destination="response-members-table-height" id="response-table-height-outlet"/>
+                        <outlet property="membersTableView" destination="response-members-table" id="response-members-table-outlet"/>
+                        <outlet property="scrollView" destination="response-scroll-view" id="response-scroll-outlet"/>
+                        <outlet property="separatorLine" destination="response-separator" id="response-separator-outlet"/>
+                        <outlet property="teamInfoHeaderLabel" destination="response-info-header" id="response-info-header-outlet"/>
+                        <outlet property="teamNameLabel" destination="response-team-name" id="response-team-name-outlet"/>
+                        <outlet property="titleHeaderLabel" destination="response-title-header" id="response-title-header-outlet"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="fmr-UI-lWB" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1449" y="975"/>
+        </scene>
+        <!--Navigation Controller-->
+        <scene sceneID="create-team-nav-scene">
+            <objects>
+                <navigationController automaticallyAdjustsScrollViewInsets="NO" id="create-team-nav-controller" sceneMemberID="viewController">
+                    <toolbarItems/>
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" id="create-team-nav-bar">
+                        <rect key="frame" x="0.0" y="16" width="393" height="54"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                        <navigationBarAppearance key="standardAppearance">
+                            <color key="backgroundColor" red="0.070588235289999995" green="0.070588235289999995" blue="0.12941176469999999" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                            <textAttributes key="titleTextAttributes">
+                                <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            </textAttributes>
+                        </navigationBarAppearance>
+                        <navigationBarAppearance key="scrollEdgeAppearance">
+                            <color key="backgroundColor" red="0.070588235289999995" green="0.070588235289999995" blue="0.12941176469999999" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                            <textAttributes key="titleTextAttributes">
+                                <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            </textAttributes>
+                        </navigationBarAppearance>
+                    </navigationBar>
+                    <nil name="viewControllers"/>
+                    <connections>
+                        <segue destination="Kul-4S-kAf" kind="relationship" relationship="rootViewController" id="root-vc-segue"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="create-team-nav-responder" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="2561" y="1010"/>
+        </scene>
+        <!--View Team In Teams View Controller-->
+        <scene sceneID="hKc-ON-wlu">
+            <objects>
+                <viewController storyboardIdentifier="ViewTeamInTeamsViewController" id="zDH-vX-IWb" customClass="ViewTeamInTeamsViewController" customModule="HackMate" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="9y8-uz-6o1">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <scrollView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="team-details-scroll">
+                                <rect key="frame" x="0.0" y="172" width="393" height="597"/>
+                                <subviews>
+                                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="content-view">
+                                        <rect key="frame" x="0.0" y="0.0" width="393" height="880"/>
+                                        <subviews>
+                                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" translatesAutoresizingMaskIntoConstraints="NO" id="team-logo-detail-imageview">
+                                                <rect key="frame" x="146.66666666666666" y="20" width="100" height="100"/>
+                                                <color key="backgroundColor" red="0.20000000000000001" green="0.22" blue="0.30000000000000004" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" constant="100" id="team-logo-detail-height"/>
+                                                    <constraint firstAttribute="width" constant="100" id="team-logo-detail-width"/>
+                                                </constraints>
+                                                <userDefinedRuntimeAttributes>
+                                                    <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                                        <integer key="value" value="50"/>
+                                                    </userDefinedRuntimeAttribute>
+                                                </userDefinedRuntimeAttributes>
+                                            </imageView>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Neural Net Ninjas" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="team-name-lbl">
+                                                <rect key="frame" x="20" y="130" width="353" height="29"/>
+                                                <fontDescription key="fontDescription" type="boldSystem" pointSize="24"/>
+                                                <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Hackathon: CodeSprint 2025" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="hackathon-name-lbl">
+                                                <rect key="frame" x="20" y="167" width="353" height="17"/>
+                                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                                <color key="textColor" red="0.59999999999999998" green="0.59999999999999998" blue="0.59999999999999998" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="3 of 4 members" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="member-count-lbl">
+                                                <rect key="frame" x="20" y="192" width="353" height="17"/>
+                                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                                <color key="textColor" red="0.59999999999999998" green="0.59999999999999998" blue="0.59999999999999998" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Members" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="members-header-lbl">
+                                                <rect key="frame" x="20" y="229" width="89" height="24"/>
+                                                <fontDescription key="fontDescription" type="boldSystem" pointSize="20"/>
+                                                <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="add-member-btn">
+                                                <rect key="frame" x="349" y="227" width="24" height="28"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" constant="28" id="add-member-btn-height"/>
+                                                    <constraint firstAttribute="width" constant="24" id="add-member-btn-width"/>
+                                                </constraints>
+                                                <color key="tintColor" red="0.33333333333333331" green="0.38431372549019605" blue="0.96470588235294119" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                <state key="normal" title="Button"/>
+                                                <buttonConfiguration key="configuration" style="plain" image="person.badge.plus" catalog="system">
+                                                    <preferredSymbolConfiguration key="preferredSymbolConfigurationForImage" scale="medium"/>
+                                                </buttonConfiguration>
+                                                <connections>
+                                                    <action selector="addMemberButtonTapped:" destination="zDH-vX-IWb" eventType="touchUpInside" id="add-member-action"/>
+                                                </connections>
+                                            </button>
+                                            <tableView clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" scrollEnabled="NO" dataMode="prototypes" style="plain" separatorStyle="none" rowHeight="-1" estimatedRowHeight="70" sectionHeaderHeight="-1" estimatedSectionHeaderHeight="-1" sectionFooterHeight="-1" estimatedSectionFooterHeight="-1" translatesAutoresizingMaskIntoConstraints="NO" id="members-table">
+                                                <rect key="frame" x="20" y="265" width="353" height="210"/>
+                                                <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" constant="210" id="members-table-height"/>
+                                                </constraints>
+                                                <prototypes>
+                                                    <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" preservesSuperviewLayoutMargins="YES" selectionStyle="none" indentationWidth="10" reuseIdentifier="MemberCell" rowHeight="70" id="member-cell" customClass="MemberTableViewCell" customModule="HackMate" customModuleProvider="target">
+                                                        <rect key="frame" x="0.0" y="50" width="353" height="70"/>
+                                                        <autoresizingMask key="autoresizingMask"/>
+                                                        <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" preservesSuperviewLayoutMargins="YES" insetsLayoutMarginsFromSafeArea="NO" tableViewCell="member-cell" id="member-cell-content">
+                                                            <rect key="frame" x="0.0" y="0.0" width="353" height="70"/>
+                                                            <autoresizingMask key="autoresizingMask"/>
+                                                            <subviews>
+                                                                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="member-container">
+                                                                    <rect key="frame" x="0.0" y="4" width="353" height="62"/>
+                                                                    <subviews>
+                                                                        <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="avatar-view">
+                                                                            <rect key="frame" x="12" y="9" width="44" height="44"/>
+                                                                            <subviews>
+                                                                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="SC" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="initials-lbl">
+                                                                                    <rect key="frame" x="0.0" y="0.0" width="44" height="44"/>
+                                                                                    <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="16"/>
+                                                                                    <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                                                    <nil key="highlightedColor"/>
+                                                                                </label>
+                                                                            </subviews>
+                                                                            <color key="backgroundColor" red="0.33333333333333331" green="0.38431372549019605" blue="0.96470588235294119" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                                            <constraints>
+                                                                                <constraint firstAttribute="height" constant="44" id="avatar-height"/>
+                                                                                <constraint firstAttribute="width" constant="44" id="avatar-width"/>
+                                                                                <constraint firstItem="initials-lbl" firstAttribute="centerY" secondItem="avatar-view" secondAttribute="centerY" id="initials-centerY"/>
+                                                                                <constraint firstItem="initials-lbl" firstAttribute="leading" secondItem="avatar-view" secondAttribute="leading" id="initials-lead"/>
+                                                                                <constraint firstItem="initials-lbl" firstAttribute="top" secondItem="avatar-view" secondAttribute="top" id="initials-top"/>
+                                                                                <constraint firstAttribute="trailing" secondItem="initials-lbl" secondAttribute="trailing" id="initials-trail"/>
+                                                                            </constraints>
+                                                                            <userDefinedRuntimeAttributes>
+                                                                                <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                                                                    <integer key="value" value="22"/>
+                                                                                </userDefinedRuntimeAttribute>
+                                                                            </userDefinedRuntimeAttributes>
+                                                                        </view>
+                                                                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Sarah Chen" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="member-name-lbl">
+                                                                            <rect key="frame" x="68" y="14" width="87.333333333333314" height="19"/>
+                                                                            <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="16"/>
+                                                                            <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                                            <nil key="highlightedColor"/>
+                                                                        </label>
+                                                                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Full Stack Eng" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="member-role-lbl">
+                                                                            <rect key="frame" x="68" y="37" width="91.333333333333314" height="17"/>
+                                                                            <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                                                            <color key="textColor" red="0.59999999999999998" green="0.59999999999999998" blue="0.59999999999999998" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                                            <nil key="highlightedColor"/>
+                                                                        </label>
+                                                                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Leader" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="leader-badge-lbl">
+                                                                            <rect key="frame" x="275" y="21" width="66" height="20"/>
+                                                                            <constraints>
+                                                                                <constraint firstAttribute="height" constant="20" id="leader-badge-height"/>
+                                                                                <constraint firstAttribute="width" relation="greaterThanOrEqual" constant="66" id="leader-badge-width"/>
+                                                                            </constraints>
+                                                                            <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="12"/>
+                                                                            <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                                            <nil key="highlightedColor"/>
+                                                                            <userDefinedRuntimeAttributes>
+                                                                                <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                                                                    <integer key="value" value="10"/>
+                                                                                </userDefinedRuntimeAttribute>
+                                                                            </userDefinedRuntimeAttributes>
+                                                                        </label>
+                                                                    </subviews>
+                                                                    <color key="backgroundColor" red="0.10300000011920929" green="0.10999999940395355" blue="0.1939999908208847" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                                                    <constraints>
+                                                                        <constraint firstItem="avatar-view" firstAttribute="centerY" secondItem="member-container" secondAttribute="centerY" id="avatar-centerY"/>
+                                                                        <constraint firstItem="avatar-view" firstAttribute="leading" secondItem="member-container" secondAttribute="leading" constant="12" id="avatar-lead"/>
+                                                                        <constraint firstItem="leader-badge-lbl" firstAttribute="centerY" secondItem="member-container" secondAttribute="centerY" id="leader-badge-centerY"/>
+                                                                        <constraint firstAttribute="trailing" secondItem="leader-badge-lbl" secondAttribute="trailing" constant="12" id="leader-badge-trail"/>
+                                                                        <constraint firstItem="member-name-lbl" firstAttribute="leading" secondItem="avatar-view" secondAttribute="trailing" constant="12" id="member-name-lead"/>
+                                                                        <constraint firstItem="member-name-lbl" firstAttribute="top" secondItem="avatar-view" secondAttribute="top" constant="5" id="member-name-top"/>
+                                                                        <constraint firstItem="member-role-lbl" firstAttribute="leading" secondItem="member-name-lbl" secondAttribute="leading" id="member-role-lead"/>
+                                                                        <constraint firstItem="member-role-lbl" firstAttribute="top" secondItem="member-name-lbl" secondAttribute="bottom" constant="4" id="member-role-top"/>
+                                                                    </constraints>
+                                                                    <userDefinedRuntimeAttributes>
+                                                                        <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                                                            <integer key="value" value="12"/>
+                                                                        </userDefinedRuntimeAttribute>
+                                                                    </userDefinedRuntimeAttributes>
+                                                                </view>
+                                                            </subviews>
+                                                            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                            <constraints>
+                                                                <constraint firstAttribute="bottom" secondItem="member-container" secondAttribute="bottom" constant="4" id="member-container-bottom"/>
+                                                                <constraint firstItem="member-container" firstAttribute="leading" secondItem="member-cell-content" secondAttribute="leading" id="member-container-lead"/>
+                                                                <constraint firstItem="member-container" firstAttribute="top" secondItem="member-cell-content" secondAttribute="top" constant="4" id="member-container-top"/>
+                                                                <constraint firstAttribute="trailing" secondItem="member-container" secondAttribute="trailing" id="member-container-trail"/>
+                                                            </constraints>
+                                                        </tableViewCellContentView>
+                                                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                        <connections>
+                                                            <outlet property="avatarView" destination="avatar-view" id="avatar-outlet"/>
+                                                            <outlet property="containerView" destination="member-container" id="member-container-outlet"/>
+                                                            <outlet property="initialsLabel" destination="initials-lbl" id="initials-outlet"/>
+                                                            <outlet property="leaderBadge" destination="leader-badge-lbl" id="leader-badge-outlet"/>
+                                                            <outlet property="nameLabel" destination="member-name-lbl" id="member-name-outlet"/>
+                                                            <outlet property="roleLabel" destination="member-role-lbl" id="member-role-outlet"/>
+                                                        </connections>
+                                                    </tableViewCell>
+                                                </prototypes>
+                                            </tableView>
+                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="view-join-requests-btn">
+                                                <rect key="frame" x="20" y="495" width="353" height="50"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" constant="50" id="view-join-requests-height"/>
+                                                </constraints>
+                                                <state key="normal" title="Button"/>
+                                                <buttonConfiguration key="configuration" style="plain" title="View Join Requests" imagePadding="8">
+                                                    <imageReference key="image" image="person.crop.circle.badge.checkmark" catalog="system" symbolScale="medium"/>
+                                                    <fontDescription key="titleFontDescription" type="system" weight="semibold" pointSize="16"/>
+                                                    <color key="baseForegroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                </buttonConfiguration>
+                                                <userDefinedRuntimeAttributes>
+                                                    <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                                        <integer key="value" value="12"/>
+                                                    </userDefinedRuntimeAttribute>
+                                                </userDefinedRuntimeAttributes>
+                                                <connections>
+                                                    <action selector="viewJoinRequestsButtonTapped:" destination="zDH-vX-IWb" eventType="touchUpInside" id="view-join-requests-action"/>
+                                                </connections>
+                                            </button>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Team Information" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="team-info-header-lbl">
+                                                <rect key="frame" x="20" y="565" width="353" height="24"/>
+                                                <fontDescription key="fontDescription" type="boldSystem" pointSize="20"/>
+                                                <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="view-hackathon-btn">
+                                                <rect key="frame" x="20" y="737" width="353" height="50"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" constant="50" id="view-hack-btn-height"/>
+                                                </constraints>
+                                                <state key="normal" title="Button"/>
+                                                <buttonConfiguration key="configuration" style="plain" title="View Hackathon">
+                                                    <fontDescription key="titleFontDescription" type="system" weight="semibold" pointSize="16"/>
+                                                    <color key="baseForegroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                </buttonConfiguration>
+                                                <connections>
+                                                    <action selector="viewHackathonButtonTapped:" destination="zDH-vX-IWb" eventType="touchUpInside" id="view-hack-action"/>
+                                                </connections>
+                                            </button>
+                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="leave-team-btn">
+                                                <rect key="frame" x="20" y="807" width="353" height="50"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" constant="50" id="leave-btn-height"/>
+                                                </constraints>
+                                                <state key="normal" title="Button"/>
+                                                <buttonConfiguration key="configuration" style="plain" title="Leave Team">
+                                                    <fontDescription key="titleFontDescription" type="system" weight="semibold" pointSize="16"/>
+                                                    <color key="baseForegroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                </buttonConfiguration>
+                                                <connections>
+                                                    <action selector="leaveTeamButtonTapped:" destination="zDH-vX-IWb" eventType="touchUpInside" id="leave-team-action"/>
+                                                </connections>
+                                            </button>
+                                            <view contentMode="scaleToFill" misplaced="YES" translatesAutoresizingMaskIntoConstraints="NO" id="info-container">
+                                                <rect key="frame" x="20" y="417" width="353" height="116"/>
+                                                <subviews>
+                                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Created On" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="created-on-label-lbl">
+                                                        <rect key="frame" x="16" y="18" width="74" height="17"/>
+                                                        <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                                        <color key="textColor" red="0.59999999999999998" green="0.59999999999999998" blue="0.59999999999999998" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                        <nil key="highlightedColor"/>
+                                                    </label>
+                                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Nov 09, 2025" textAlignment="right" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="created-date-value-lbl">
+                                                        <rect key="frame" x="249" y="18" width="88" height="17"/>
+                                                        <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                                        <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                        <nil key="highlightedColor"/>
+                                                    </label>
+                                                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="separator-line">
+                                                        <rect key="frame" x="16" y="57.666666666666629" width="321" height="1"/>
+                                                        <color key="backgroundColor" red="0.20000000000000001" green="0.20000000000000001" blue="0.29999999999999999" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                        <constraints>
+                                                            <constraint firstAttribute="height" constant="1" id="separator-height"/>
+                                                        </constraints>
+                                                    </view>
+                                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Max Members" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="max-members-label-lbl">
+                                                        <rect key="frame" x="16" y="80.666666666666629" width="91.333333333333329" height="17"/>
+                                                        <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                                        <color key="textColor" red="0.59999999999999998" green="0.59999999999999998" blue="0.59999999999999998" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                        <nil key="highlightedColor"/>
+                                                    </label>
+                                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="4" textAlignment="right" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="max-members-value-lbl">
+                                                        <rect key="frame" x="328" y="80.666666666666629" width="9" height="17"/>
+                                                        <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                                        <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                        <nil key="highlightedColor"/>
+                                                    </label>
+                                                </subviews>
+                                                <color key="backgroundColor" red="0.10300000011920929" green="0.10999999940395355" blue="0.1939999908208847" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                                <constraints>
+                                                    <constraint firstItem="created-on-label-lbl" firstAttribute="leading" secondItem="info-container" secondAttribute="leading" constant="16" id="created-label-lead"/>
+                                                    <constraint firstItem="created-on-label-lbl" firstAttribute="top" secondItem="info-container" secondAttribute="top" constant="18" id="created-label-top"/>
+                                                    <constraint firstAttribute="trailing" secondItem="created-date-value-lbl" secondAttribute="trailing" constant="16" id="created-value-trail"/>
+                                                    <constraint firstItem="created-date-value-lbl" firstAttribute="centerY" secondItem="created-on-label-lbl" secondAttribute="centerY" id="created-value-y"/>
+                                                    <constraint firstAttribute="height" constant="116" id="info-container-height"/>
+                                                    <constraint firstItem="max-members-label-lbl" firstAttribute="leading" secondItem="info-container" secondAttribute="leading" constant="16" id="max-label-lead"/>
+                                                    <constraint firstItem="max-members-label-lbl" firstAttribute="top" secondItem="separator-line" secondAttribute="bottom" constant="22" id="max-label-top"/>
+                                                    <constraint firstAttribute="trailing" secondItem="max-members-value-lbl" secondAttribute="trailing" constant="16" id="max-value-trail"/>
+                                                    <constraint firstItem="max-members-value-lbl" firstAttribute="centerY" secondItem="max-members-label-lbl" secondAttribute="centerY" id="max-value-y"/>
+                                                    <constraint firstItem="separator-line" firstAttribute="centerY" secondItem="info-container" secondAttribute="centerY" id="separator-centerY"/>
+                                                    <constraint firstItem="separator-line" firstAttribute="leading" secondItem="info-container" secondAttribute="leading" constant="16" id="separator-lead"/>
+                                                    <constraint firstAttribute="trailing" secondItem="separator-line" secondAttribute="trailing" constant="16" id="separator-trail"/>
+                                                </constraints>
+                                                <userDefinedRuntimeAttributes>
+                                                    <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                                        <integer key="value" value="12"/>
+                                                    </userDefinedRuntimeAttribute>
+                                                </userDefinedRuntimeAttributes>
+                                            </view>
+                                        </subviews>
+                                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <constraints>
+                                            <constraint firstItem="add-member-btn" firstAttribute="centerY" secondItem="members-header-lbl" secondAttribute="centerY" id="add-member-btn-centerY"/>
+                                            <constraint firstAttribute="trailing" secondItem="add-member-btn" secondAttribute="trailing" constant="20" id="add-member-btn-trail"/>
+                                            <constraint firstItem="add-member-btn" firstAttribute="leading" relation="greaterThanOrEqual" secondItem="members-header-lbl" secondAttribute="trailing" constant="12" id="add-member-spacing"/>
+                                            <constraint firstAttribute="trailing" secondItem="hackathon-name-lbl" secondAttribute="trailing" constant="20" id="hack-name-trail"/>
+                                            <constraint firstItem="hackathon-name-lbl" firstAttribute="leading" secondItem="content-view" secondAttribute="leading" constant="20" id="hackathon-name-lead"/>
+                                            <constraint firstItem="hackathon-name-lbl" firstAttribute="top" secondItem="team-name-lbl" secondAttribute="bottom" constant="8" id="hackathon-name-top"/>
+                                            <constraint firstItem="info-container" firstAttribute="leading" secondItem="content-view" secondAttribute="leading" constant="20" id="info-container-lead"/>
+                                            <constraint firstItem="info-container" firstAttribute="top" secondItem="team-info-header-lbl" secondAttribute="bottom" constant="12" id="info-container-top"/>
+                                            <constraint firstAttribute="trailing" secondItem="info-container" secondAttribute="trailing" constant="20" id="info-container-trail"/>
+                                            <constraint firstAttribute="bottom" secondItem="leave-team-btn" secondAttribute="bottom" constant="23" id="leave-btn-bottom"/>
+                                            <constraint firstItem="leave-team-btn" firstAttribute="leading" secondItem="content-view" secondAttribute="leading" constant="20" id="leave-btn-lead"/>
+                                            <constraint firstItem="leave-team-btn" firstAttribute="top" secondItem="view-hackathon-btn" secondAttribute="bottom" constant="20" id="leave-btn-top"/>
+                                            <constraint firstAttribute="trailing" secondItem="leave-team-btn" secondAttribute="trailing" constant="20" id="leave-btn-trail"/>
+                                            <constraint firstItem="member-count-lbl" firstAttribute="leading" secondItem="content-view" secondAttribute="leading" constant="20" id="member-count-lead"/>
+                                            <constraint firstItem="member-count-lbl" firstAttribute="top" secondItem="hackathon-name-lbl" secondAttribute="bottom" constant="8" id="member-count-top"/>
+                                            <constraint firstAttribute="trailing" secondItem="member-count-lbl" secondAttribute="trailing" constant="20" id="member-count-trail"/>
+                                            <constraint firstItem="members-header-lbl" firstAttribute="leading" secondItem="content-view" secondAttribute="leading" constant="20" id="members-header-lead"/>
+                                            <constraint firstItem="members-header-lbl" firstAttribute="top" secondItem="member-count-lbl" secondAttribute="bottom" constant="20" id="members-header-top"/>
+                                            <constraint firstItem="members-table" firstAttribute="leading" secondItem="content-view" secondAttribute="leading" constant="20" id="members-table-lead"/>
+                                            <constraint firstItem="members-table" firstAttribute="top" secondItem="members-header-lbl" secondAttribute="bottom" constant="12" id="members-table-top"/>
+                                            <constraint firstAttribute="trailing" secondItem="members-table" secondAttribute="trailing" constant="20" id="members-table-trail"/>
+                                            <constraint firstItem="team-info-header-lbl" firstAttribute="leading" secondItem="content-view" secondAttribute="leading" constant="20" id="team-info-header-lead"/>
+                                            <constraint firstItem="team-info-header-lbl" firstAttribute="top" secondItem="view-join-requests-btn" secondAttribute="bottom" constant="20" id="team-info-header-top"/>
+                                            <constraint firstAttribute="trailing" secondItem="team-info-header-lbl" secondAttribute="trailing" constant="20" id="team-info-header-trail"/>
+                                            <constraint firstItem="team-logo-detail-imageview" firstAttribute="centerX" secondItem="content-view" secondAttribute="centerX" id="team-logo-detail-centerX"/>
+                                            <constraint firstItem="team-logo-detail-imageview" firstAttribute="top" secondItem="content-view" secondAttribute="top" constant="20" id="team-logo-detail-top"/>
+                                            <constraint firstItem="team-name-lbl" firstAttribute="leading" secondItem="content-view" secondAttribute="leading" constant="20" id="team-name-lead"/>
+                                            <constraint firstItem="team-name-lbl" firstAttribute="top" secondItem="team-logo-detail-imageview" secondAttribute="bottom" constant="10" id="team-name-top"/>
+                                            <constraint firstAttribute="trailing" secondItem="team-name-lbl" secondAttribute="trailing" constant="20" id="team-name-trail"/>
+                                            <constraint firstItem="view-hackathon-btn" firstAttribute="leading" secondItem="content-view" secondAttribute="leading" constant="20" id="view-hack-btn-lead"/>
+                                            <constraint firstItem="view-hackathon-btn" firstAttribute="top" secondItem="info-container" secondAttribute="bottom" constant="20" id="view-hack-btn-top"/>
+                                            <constraint firstAttribute="trailing" secondItem="view-hackathon-btn" secondAttribute="trailing" constant="20" id="view-hack-btn-trail"/>
+                                            <constraint firstItem="view-join-requests-btn" firstAttribute="leading" secondItem="content-view" secondAttribute="leading" constant="20" id="view-join-requests-lead"/>
+                                            <constraint firstItem="view-join-requests-btn" firstAttribute="top" secondItem="members-table" secondAttribute="bottom" constant="20" id="view-join-requests-top"/>
+                                            <constraint firstAttribute="trailing" secondItem="view-join-requests-btn" secondAttribute="trailing" constant="20" id="view-join-requests-trail"/>
+                                            <constraint firstAttribute="width" constant="393" id="width-constraint"/>
+                                        </constraints>
+                                    </view>
+                                </subviews>
+                                <constraints>
+                                    <constraint firstItem="content-view" firstAttribute="leading" secondItem="team-details-scroll" secondAttribute="leading" id="content-lead"/>
+                                    <constraint firstItem="content-view" firstAttribute="top" secondItem="team-details-scroll" secondAttribute="top" id="content-top"/>
+                                    <constraint firstItem="content-view" firstAttribute="trailing" secondItem="team-details-scroll" secondAttribute="trailing" id="content-trail"/>
+                                    <constraint firstAttribute="bottom" secondItem="content-view" secondAttribute="bottom" id="scroll-bottom"/>
+                                    <constraint firstItem="content-view" firstAttribute="width" secondItem="team-details-scroll" secondAttribute="width" id="scroll-width"/>
+                                </constraints>
+                            </scrollView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="oNW-4r-8Zl"/>
+                        <color key="backgroundColor" red="0.070588235294117646" green="0.070588235294117646" blue="0.12941176470588237" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                        <constraints>
+                            <constraint firstAttribute="bottom" secondItem="team-details-scroll" secondAttribute="bottom" constant="83" id="scroll-bottom-constraint"/>
+                            <constraint firstItem="team-details-scroll" firstAttribute="leading" secondItem="oNW-4r-8Zl" secondAttribute="leading" id="scroll-lead"/>
+                            <constraint firstItem="team-details-scroll" firstAttribute="top" secondItem="oNW-4r-8Zl" secondAttribute="top" id="scroll-top"/>
+                            <constraint firstItem="oNW-4r-8Zl" firstAttribute="trailing" secondItem="team-details-scroll" secondAttribute="trailing" id="scroll-trail"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="contentScrollView" destination="team-details-scroll" id="team-details-scroll-outlet"/>
+                        <outlet property="addMemberButton" destination="add-member-btn" id="add-member-outlet"/>
+                        <outlet property="createdDateLabel" destination="created-date-value-lbl" id="created-date-outlet"/>
+                        <outlet property="hackathonNameLabel" destination="hackathon-name-lbl" id="hack-name-outlet"/>
+                        <outlet property="leaveTeamButton" destination="leave-team-btn" id="leave-btn-outlet"/>
+                        <outlet property="maxMembersLabel" destination="max-members-value-lbl" id="max-members-outlet"/>
+                        <outlet property="memberCountLabel" destination="member-count-lbl" id="member-count-outlet"/>
+                        <outlet property="membersTableView" destination="members-table" id="members-table-outlet"/>
+                        <outlet property="teamLogoImageView" destination="team-logo-detail-imageview" id="team-logo-detail-outlet"/>
+                        <outlet property="teamNameLabel" destination="team-name-lbl" id="team-name-outlet"/>
+                        <outlet property="viewHackathonButton" destination="view-hackathon-btn" id="view-hack-btn-outlet"/>
+                        <outlet property="viewJoinRequestsButton" destination="view-join-requests-btn" id="view-join-requests-outlet"/>
+                        <segue destination="hackathon-details-ref" kind="show" identifier="ShowHackathonDetailsFromTeam" id="hackathon-segue"/>
+                        <segue destination="review-applicants-ref" kind="show" identifier="ShowReviewApplicants" id="review-applicants-segue"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="Lvk-0h-a8A" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="3442" y="237"/>
+        </scene>
+        <!--HackathonDetailsViewController-->
+        <scene sceneID="hackathon-details-ref-scene">
+            <objects>
+                <viewControllerPlaceholder storyboardName="Home" referencedIdentifier="HackathonDetailsViewController" id="hackathon-details-ref" sceneMemberID="viewController">
+                    <navigationItem key="navigationItem" id="hackathon-nav-item"/>
+                </viewControllerPlaceholder>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="hackathon-ref-responder" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="4200" y="237"/>
+        </scene>
+        <!--ReviewApplicantsViewController-->
+        <scene sceneID="review-applicants-ref-scene">
+            <objects>
+                <viewControllerPlaceholder storyboardName="Home" referencedIdentifier="ReviewApplicantsViewController" id="review-applicants-ref" sceneMemberID="viewController">
+                    <navigationItem key="navigationItem" id="review-applicants-nav-item"/>
+                </viewControllerPlaceholder>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="review-applicants-ref-responder" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="4200" y="580"/>
+        </scene>
+        <!--Teams-->
+        <scene sceneID="qSf-jX-28d">
+            <objects>
+                <navigationController automaticallyAdjustsScrollViewInsets="NO" id="ufc-4e-uVM" sceneMemberID="viewController">
+                    <tabBarItem key="tabBarItem" title="Teams" image="person.3" catalog="system" id="UK0-ek-zNM"/>
+                    <toolbarItems/>
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" id="KiF-cn-obT">
+                        <rect key="frame" x="0.0" y="118" width="393" height="54"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <nil name="viewControllers"/>
+                    <connections>
+                        <segue destination="Y6W-OH-hqX" kind="relationship" relationship="rootViewController" id="KNv-br-hhQ"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="fgu-oq-0MW" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1634.3511450381679" y="236.61971830985917"/>
+        </scene>
+    </scenes>
+    <resources>
+        <image name="chevron.right" catalog="system" width="97" height="128"/>
+        <image name="pencil.circle.fill" catalog="system" width="128" height="123"/>
+        <image name="person.3" catalog="system" width="128" height="66"/>
+        <image name="person.badge.plus" catalog="system" width="128" height="124"/>
+        <image name="person.crop.circle.badge.checkmark" catalog="system" width="128" height="114"/>
+        <image name="xmark" catalog="system" width="128" height="113"/>
+    </resources>
+</document>

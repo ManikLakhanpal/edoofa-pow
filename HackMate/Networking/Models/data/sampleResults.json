@@ -1,0 +1,13 @@
+[
+  {
+    "id": "00000000-0000-0000-0000-000000000007",
+    "teamName": "Team Alpha",
+    "projectTitle": "Project Aurora",
+    "awardTitle": "Top Place",
+    "awardCategory": "Most Innovative",
+    "hackathonId": "00000000-0000-0000-0000-000000000003",
+    "projectDescription": "An example project to bootstrap app state",
+    "position": 1,
+    "dateAwarded": 754016400
+  }
+]

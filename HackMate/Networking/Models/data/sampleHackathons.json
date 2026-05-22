@@ -1,0 +1,369 @@
+[
+  {
+    "id": "00000000-0000-0000-0000-000000000101",
+    "bannerImage": "home1",
+    "name": "AI Innovation Challenge",
+    "tagline": "Build the future with AI",
+    "description": "Join us for an exciting hackathon where innovators and creators come together to build amazing AI-powered projects. This is your chance to showcase your skills and collaborate with talented developers.",
+    "dates": {
+      "start": 1771113600,
+      "end": 1773532800
+    },
+    "type": "Online",
+    "eligibility": "Open to all developers and designers",
+    "rules": [
+      "Teams of 2-4 members",
+      "Original projects only",
+      "Submit by deadline"
+    ],
+    "teamSize": 4,
+    "featured": true,
+    "prizes": [
+      {
+        "image": "prize1",
+        "description": "First Place: ₹10,000"
+      },
+      {
+        "image": "prize2",
+        "description": "Second Place: ₹5,000"
+      },
+      {
+        "image": "prize3",
+        "description": "Third Place: ₹2,500"
+      }
+    ],
+    "registrationDeadline": 1772236800,
+    "maxParticipants": 100,
+    "currentParticipants": 78,
+    "location": null,
+    "organizer": "Overthinkers",
+    "organizerId": "00000000-0000-0000-0000-000000000002",
+    "totalPrize": "₹17,500",
+    "categories": [
+      "AI/ML",
+      "Web Dev"
+    ],
+    "createdAt": 1734220800
+  },
+  {
+    "id": "00000000-0000-0000-0000-000000000102",
+    "bannerImage": "home2",
+    "name": "Future Tech Summit",
+    "tagline": "Innovate for tomorrow",
+    "description": "A hybrid hackathon bringing together the best minds in technology. Work on cutting-edge solutions that will shape the future of digital innovation.",
+    "dates": {
+      "start": 1770681600,
+      "end": 1773100800
+    },
+    "type": "Hybrid",
+    "eligibility": "Open to all",
+    "rules": [
+      "Be creative",
+      "Work as a team",
+      "Present your solution"
+    ],
+    "teamSize": 5,
+    "featured": true,
+    "prizes": [
+      {
+        "image": "prize1",
+        "description": "First Place: ₹15,000"
+      },
+      {
+        "image": "prize2",
+        "description": "Second Place: ₹8,000"
+      },
+      {
+        "image": "prize3",
+        "description": "Third Place: ₹4,000"
+      }
+    ],
+    "registrationDeadline": 1772236800,
+    "maxParticipants": 150,
+    "currentParticipants": 45,
+    "location": "Mumbai, India",
+    "organizer": "Overthinkers",
+    "organizerId": "00000000-0000-0000-0000-000000000002",
+    "totalPrize": "₹27,000",
+    "categories": [
+      "IoT",
+      "Web Dev"
+    ],
+    "createdAt": 1734220800
+  },
+  {
+    "id": "00000000-0000-0000-0000-000000000103",
+    "bannerImage": "home3",
+    "name": "Code for Change",
+    "tagline": "Social impact through code",
+    "description": "Create applications that make a real difference in people's lives. Focus on social good and community impact through innovative technology solutions.",
+    "dates": {
+      "start": 1771977600,
+      "end": 1772150400
+    },
+    "type": "Onsite",
+    "eligibility": "Students and professionals",
+    "rules": [
+      "Focus on social impact",
+      "Open source required",
+      "Demo your project"
+    ],
+    "teamSize": 4,
+    "featured": false,
+    "prizes": [
+      {
+        "image": "prize1",
+        "description": "First Place: ₹8,000"
+      },
+      {
+        "image": "prize2",
+        "description": "Second Place: ₹4,000"
+      },
+      {
+        "image": "prize3",
+        "description": "Third Place: ₹2,000"
+      }
+    ],
+    "registrationDeadline": 1771718400,
+    "maxParticipants": 80,
+    "currentParticipants": 73,
+    "location": "Bangalore, India",
+    "organizer": "Overthinkers",
+    "organizerId": "00000000-0000-0000-0000-000000000002",
+    "totalPrize": "₹14,000",
+    "categories": [
+      "Design",
+      "Web Dev"
+    ],
+    "createdAt": 1734220800
+  },
+  {
+    "id": "00000000-0000-0000-0000-000000000104",
+    "bannerImage": "home",
+    "name": "Web3 Hackathon",
+    "tagline": "Decentralized applications",
+    "description": "Dive into the world of blockchain and Web3. Build decentralized applications that leverage the power of distributed ledger technology.",
+    "dates": {
+      "start": 1772668800,
+      "end": 1772841600
+    },
+    "type": "Online",
+    "eligibility": "Blockchain enthusiasts",
+    "rules": [
+      "Use blockchain technology",
+      "Smart contracts required",
+      "Security-first approach"
+    ],
+    "teamSize": 4,
+    "featured": true,
+    "prizes": [
+      {
+        "image": "prize1",
+        "description": "First Place: ₹25,000"
+      },
+      {
+        "image": "prize2",
+        "description": "Second Place: ₹12,000"
+      },
+      {
+        "image": "prize3",
+        "description": "Third Place: ₹6,000"
+      }
+    ],
+    "registrationDeadline": 1772323200,
+    "maxParticipants": 200,
+    "currentParticipants": 15,
+    "location": null,
+    "organizer": "Overthinkers",
+    "organizerId": "00000000-0000-0000-0000-000000000002",
+    "totalPrize": "₹43,000",
+    "categories": [
+      "Blockchain",
+      "Web Dev"
+    ],
+    "createdAt": 1734220800
+  },
+  {
+    "id": "00000000-0000-0000-0000-000000000105",
+    "bannerImage": "home1",
+    "name": "Mobile App Marathon",
+    "tagline": "iOS & Android development",
+    "description": "Build innovative mobile applications for iOS and Android platforms. Show off your mobile development skills in this intensive 48-hour hackathon.",
+    "dates": {
+      "start": 1773273600,
+      "end": 1773446400
+    },
+    "type": "Hybrid",
+    "eligibility": "Mobile developers",
+    "rules": [
+      "Native or cross-platform",
+      "Working prototype required",
+      "App Store ready"
+    ],
+    "teamSize": 4,
+    "featured": true,
+    "prizes": [
+      {
+        "image": "prize1",
+        "description": "First Place: ₹18,000"
+      },
+      {
+        "image": "prize2",
+        "description": "Second Place: ₹9,000"
+      },
+      {
+        "image": "prize3",
+        "description": "Third Place: ₹4,500"
+      }
+    ],
+    "registrationDeadline": 1772928000,
+    "maxParticipants": 100,
+    "currentParticipants": 22,
+    "location": "Delhi, India",
+    "organizer": "Overthinkers",
+    "organizerId": "00000000-0000-0000-0000-000000000002",
+    "totalPrize": "₹31,500",
+    "categories": [
+      "Mobile",
+      "Design"
+    ],
+    "createdAt": 1734220800
+  },
+  {
+    "id": "00000000-0000-0000-0000-000000000106",
+    "bannerImage": "home2",
+    "name": "AR/VR Experience",
+    "tagline": "Immersive tech challenge",
+    "description": "Create immersive augmented and virtual reality experiences. Push the boundaries of what's possible with XR technology.",
+    "dates": {
+      "start": 1771200000,
+      "end": 1773619200
+    },
+    "type": "Online",
+    "eligibility": "XR developers and designers",
+    "rules": [
+      "AR or VR required",
+      "User experience focus",
+      "Interactive demo"
+    ],
+    "teamSize": 4,
+    "featured": true,
+    "prizes": [
+      {
+        "image": "prize1",
+        "description": "First Place: ₹20,000"
+      },
+      {
+        "image": "prize2",
+        "description": "Second Place: ₹10,000"
+      },
+      {
+        "image": "prize3",
+        "description": "Third Place: ₹5,000"
+      }
+    ],
+    "registrationDeadline": 1772323200,
+    "maxParticipants": 150,
+    "currentParticipants": 42,
+    "location": null,
+    "organizer": "Overthinkers",
+    "organizerId": "00000000-0000-0000-0000-000000000002",
+    "totalPrize": "₹35,000",
+    "categories": [
+      "AR/VR",
+      "Design"
+    ],
+    "createdAt": 1734220800
+  },
+  {
+    "id": "00000000-0000-0000-0000-000000000107",
+    "bannerImage": "home3",
+    "name": "Cloud Computing Challenge",
+    "tagline": "Scalable cloud solutions",
+    "description": "Design and build scalable cloud-native applications. Learn about modern cloud architecture while competing for prizes.",
+    "dates": {
+      "start": 1773964800,
+      "end": 1774137600
+    },
+    "type": "Online",
+    "eligibility": "Cloud developers",
+    "rules": [
+      "Cloud-native architecture",
+      "Scalability focus",
+      "Cost optimization"
+    ],
+    "teamSize": 4,
+    "featured": true,
+    "prizes": [
+      {
+        "image": "prize1",
+        "description": "First Place: ₹22,000"
+      },
+      {
+        "image": "prize2",
+        "description": "Second Place: ₹11,000"
+      },
+      {
+        "image": "prize3",
+        "description": "Third Place: ₹5,500"
+      }
+    ],
+    "registrationDeadline": 1773532800,
+    "maxParticipants": 180,
+    "currentParticipants": 95,
+    "location": null,
+    "organizer": "Overthinkers",
+    "organizerId": "00000000-0000-0000-0000-000000000002",
+    "totalPrize": "₹38,500",
+    "categories": [
+      "IoT",
+      "AI/ML"
+    ],
+    "createdAt": 1734220800
+  },
+  {
+    "id": "00000000-0000-0000-0000-000000000108",
+    "bannerImage": "home",
+    "name": "Design Sprint",
+    "tagline": "Creative solutions in 48h",
+    "description": "A design-focused hackathon where creativity meets technology. Create beautiful and functional user interfaces and experiences.",
+    "dates": {
+      "start": 1774656000,
+      "end": 1774828800
+    },
+    "type": "Online",
+    "eligibility": "Designers and developers",
+    "rules": [
+      "UI/UX excellence",
+      "Figma or Sketch files",
+      "Working prototype"
+    ],
+    "teamSize": 4,
+    "featured": false,
+    "prizes": [
+      {
+        "image": "prize1",
+        "description": "First Place: ₹12,000"
+      },
+      {
+        "image": "prize2",
+        "description": "Second Place: ₹6,000"
+      },
+      {
+        "image": "prize3",
+        "description": "Third Place: ₹3,000"
+      }
+    ],
+    "registrationDeadline": 1774224000,
+    "maxParticipants": 120,
+    "currentParticipants": 85,
+    "location": null,
+    "organizer": "Overthinkers",
+    "organizerId": "00000000-0000-0000-0000-000000000002",
+    "totalPrize": "₹21,000",
+    "categories": [
+      "Design"
+    ],
+    "createdAt": 1734220800
+  }
+]
